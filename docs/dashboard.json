@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T15:30:11.136983+00:00",
+  "generated_at": "2026-11-30T15:45:27.589709+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 102936.13,
   "overdue_total": 8510.0,
@@ -107,8 +107,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 15,
-      "value": 12845.0,
+      "card_count": 14,
+      "value": 12680.0,
       "missing": 0
     },
     {
@@ -128,8 +128,8 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 9,
-      "value": 3235.0,
+      "card_count": 10,
+      "value": 3400.0,
       "missing": 0
     }
   ],
@@ -2087,25 +2087,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6ac51ed21f4e9f95d175d7b6",
-      "name": "SUN PO 389403 Line 1",
-      "url": "https://trello.com/c/YfumstZ1/2221-sun-po-389403-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "389403",
-      "line": 1,
-      "part": "108167",
-      "due": "2026-11-25T18:50:00.000Z",
-      "overdue": true,
-      "value": 165.0,
-      "qty": 1.0,
-      "unit_price": 165.0,
-      "description": "END CAP - LCR",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af1cfce777a209c99386bd2",
       "name": "SUN PO 390250 Line 5",
       "url": "https://trello.com/c/CS34WLEk/2290-sun-po-390250-line-5",
@@ -2121,6 +2102,25 @@
       "qty": 1.0,
       "unit_price": 165.0,
       "description": "SPACER LOWER FEED ROLL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6ac51ed21f4e9f95d175d7b6",
+      "name": "SUN PO 389403 Line 1",
+      "url": "https://trello.com/c/YfumstZ1/2221-sun-po-389403-line-1",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "customer": "Sun Automation",
+      "po_number": "389403",
+      "line": 1,
+      "part": "108167",
+      "due": "2026-11-25T18:50:00.000Z",
+      "overdue": true,
+      "value": 165.0,
+      "qty": 1.0,
+      "unit_price": 165.0,
+      "description": "END CAP - LCR",
       "status": "ok",
       "source": "gmail-or-folder"
     },
