@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-11-30T20:20:15.696353+00:00",
+  "generated_at": "2026-11-30T20:22:24.919181+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 103573.87,
-  "overdue_total": 20215.0,
+  "grand_total": 105103.87,
+  "overdue_total": 21745.0,
   "missing_count": 8,
-  "card_count": 125,
+  "card_count": 130,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -37,8 +37,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecd",
       "list_name": "PaperWork Made",
-      "card_count": 43,
-      "value": 34935.0,
+      "card_count": 42,
+      "value": 34680.0,
       "missing": 0
     },
     {
@@ -133,18 +133,25 @@
       "missing": 0
     },
     {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 255.0,
+      "missing": 0
+    },
+    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 8,
-      "value": 2767.74,
+      "card_count": 13,
+      "value": 4297.74,
       "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 118,
-      "value": 103573.87,
+      "card_count": 123,
+      "value": 105103.87,
       "missing": 1
     },
     {
@@ -1334,6 +1341,44 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6a8ecd2223e962b8c16bd6cf",
+      "name": "SUN PO 388320 Line 14",
+      "url": "https://trello.com/c/tuvI2IGM/2132-sun-po-388320-line-14",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "388320",
+      "line": 14,
+      "part": "11990000",
+      "due": "2026-11-30T18:50:00.000Z",
+      "overdue": true,
+      "value": 540.0,
+      "qty": 6.0,
+      "unit_price": 90.0,
+      "description": "ADAPTER SHAFT ENCODER VT SDRC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6ac51ed661cd28d617b483e9",
+      "name": "SUN PO 389403 Line 5",
+      "url": "https://trello.com/c/PSciYti2/2225-sun-po-389403-line-5",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "389403",
+      "line": 5,
+      "part": "11395600",
+      "due": "2026-11-27T18:50:00.000Z",
+      "overdue": true,
+      "value": 525.0,
+      "qty": 1.0,
+      "unit_price": 525.0,
+      "description": "BLOCK SLIDING",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6af1cfcc687ff700f566c1e6",
       "name": "SUN PO 390250 Line 3",
       "url": "https://trello.com/c/qA3mTcfl/2288-sun-po-390250-line-3",
@@ -1926,8 +1971,8 @@
       "card_id": "6af310753d153df2dc77e7bb",
       "name": "SUN PO 390291 Line 9",
       "url": "https://trello.com/c/PMd9XidA/2311-sun-po-390291-line-9",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "390291",
       "line": 9,
@@ -2075,6 +2120,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6ad65e62824172aee54f1bd4",
+      "name": "SUN PO 389682 Line 10",
+      "url": "https://trello.com/c/m9JFqtuM/2248-sun-po-389682-line-10",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "389682",
+      "line": 10,
+      "part": "416678",
+      "due": "2026-11-23T18:50:00.000Z",
+      "overdue": true,
+      "value": 205.0,
+      "qty": 1.0,
+      "unit_price": 205.0,
+      "description": "SHAFT IDLER STUD",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6ad65e618eb85c05abbe61a2",
       "name": "SUN PO 389682 Line 9",
       "url": "https://trello.com/c/vSPIqDGo/2247-sun-po-389682-line-9",
@@ -2185,6 +2249,25 @@
       "qty": 1.0,
       "unit_price": 165.0,
       "description": "SPACER LOWER FEED ROLL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6ac51ed21f4e9f95d175d7b6",
+      "name": "SUN PO 389403 Line 1",
+      "url": "https://trello.com/c/YfumstZ1/2221-sun-po-389403-line-1",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "389403",
+      "line": 1,
+      "part": "108167",
+      "due": "2026-11-25T18:50:00.000Z",
+      "overdue": true,
+      "value": 165.0,
+      "qty": 1.0,
+      "unit_price": 165.0,
+      "description": "END CAP - LCR",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -2318,6 +2401,25 @@
       "qty": 1.0,
       "unit_price": 95.0,
       "description": "STUD IDLER FIXED",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6acf976da4337e675d0e56da",
+      "name": "SUN PO 389581 Line 3",
+      "url": "https://trello.com/c/w62t9oeH/2232-sun-po-389581-line-3",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "389581",
+      "line": 3,
+      "part": "416364",
+      "due": "2026-11-23T18:50:00.000Z",
+      "overdue": true,
+      "value": 95.0,
+      "qty": 1.0,
+      "unit_price": 95.0,
+      "description": "EXTENSION SHAFT",
       "status": "ok",
       "source": "gmail-or-folder"
     },
