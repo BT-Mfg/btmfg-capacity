@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T12:30:47.304034+00:00",
+  "generated_at": "2026-12-02T12:42:38.622508+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 97981.13,
-  "overdue_total": 17070.0,
+  "grand_total": 99821.13,
+  "overdue_total": 18910.0,
   "missing_count": 8,
-  "card_count": 115,
+  "card_count": 116,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -114,8 +114,15 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 14,
-      "value": 21645.0,
+      "card_count": 13,
+      "value": 21295.0,
+      "missing": 0
+    },
+    {
+      "list_id": "62e926e0ad2344544b0e7ed7",
+      "list_name": "At Post Process",
+      "card_count": 1,
+      "value": 350.0,
       "missing": 0
     },
     {
@@ -128,16 +135,16 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 2,
-      "value": 2020.0,
+      "card_count": 3,
+      "value": 3860.0,
       "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 108,
-      "value": 97981.13,
+      "card_count": 109,
+      "value": 99821.13,
       "missing": 1
     },
     {
@@ -373,6 +380,25 @@
       "qty": 2.0,
       "unit_price": 950.0,
       "description": "(C5) COVER REDUCER DRIVE PRINT CYL SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6a98600a131e667bb94ce7db",
+      "name": "SUN PO 388630 Line 1",
+      "url": "https://trello.com/c/1sqUFMlR/2145-sun-po-388630-line-1",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "388630",
+      "line": 1,
+      "part": "12043800",
+      "due": "2026-11-20T18:50:00.000Z",
+      "overdue": true,
+      "value": 1840.0,
+      "qty": 16.0,
+      "unit_price": 115.0,
+      "description": "(C5) BRACE CORNER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1498,25 +1524,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a98600b4a0ad62cceb4d8a4",
-      "name": "SUN PO 388630 Line 2",
-      "url": "https://trello.com/c/WzIyl0fa/2146-sun-po-388630-line-2",
-      "list_id": "643d227b2e31a2d2952a4a97",
-      "list_name": "Okuma M560",
-      "customer": "Sun Automation",
-      "po_number": "388630",
-      "line": 2,
-      "part": "12132600",
-      "due": "2026-11-20T18:50:00.000Z",
-      "overdue": true,
-      "value": 350.0,
-      "qty": 2.0,
-      "unit_price": 175.0,
-      "description": "(C1) DOOR GREASE SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6a99cd9d75a8b97364f55cc9",
       "name": "SUN PO 388660 Line 2",
       "url": "https://trello.com/c/bdAR1gqT/2153-sun-po-388660-line-2",
@@ -1551,6 +1558,25 @@
       "qty": 2.0,
       "unit_price": 175.0,
       "description": "PLATE MOUNTING",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6a98600b4a0ad62cceb4d8a4",
+      "name": "SUN PO 388630 Line 2",
+      "url": "https://trello.com/c/WzIyl0fa/2146-sun-po-388630-line-2",
+      "list_id": "62e926e0ad2344544b0e7ed7",
+      "list_name": "At Post Process",
+      "customer": "Sun Automation",
+      "po_number": "388630",
+      "line": 2,
+      "part": "12132600",
+      "due": "2026-11-20T18:50:00.000Z",
+      "overdue": true,
+      "value": 350.0,
+      "qty": 2.0,
+      "unit_price": 175.0,
+      "description": "(C1) DOOR GREASE SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
