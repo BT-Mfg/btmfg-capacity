@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T18:37:18.408607+00:00",
+  "generated_at": "2026-12-02T18:42:20.180089+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 99821.13,
   "overdue_total": 18910.0,
@@ -114,15 +114,8 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 13,
-      "value": 21295.0,
-      "missing": 0
-    },
-    {
-      "list_id": "62e926e0ad2344544b0e7ed7",
-      "list_name": "At Post Process",
-      "card_count": 1,
-      "value": 350.0,
+      "card_count": 12,
+      "value": 20945.0,
       "missing": 0
     },
     {
@@ -130,6 +123,13 @@
       "list_name": "Inspection",
       "card_count": 8,
       "value": 5200.0,
+      "missing": 0
+    },
+    {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 2,
+      "value": 700.0,
       "missing": 0
     },
     {
@@ -1524,25 +1524,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a99cd9d75a8b97364f55cc9",
-      "name": "SUN PO 388660 Line 2",
-      "url": "https://trello.com/c/bdAR1gqT/2153-sun-po-388660-line-2",
-      "list_id": "643d227b2e31a2d2952a4a97",
-      "list_name": "Okuma M560",
-      "customer": "Sun Automation",
-      "po_number": "388660",
-      "line": 2,
-      "part": "12132600",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": false,
-      "value": 350.0,
-      "qty": 2.0,
-      "unit_price": 175.0,
-      "description": "(C1) DOOR GREASE SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af31076876b1cfae506d6e9",
       "name": "SUN PO 390291 Line 10",
       "url": "https://trello.com/c/iPkAuND2/2312-sun-po-390291-line-10",
@@ -1565,14 +1546,33 @@
       "card_id": "6a98600b4a0ad62cceb4d8a4",
       "name": "SUN PO 388630 Line 2",
       "url": "https://trello.com/c/WzIyl0fa/2146-sun-po-388630-line-2",
-      "list_id": "62e926e0ad2344544b0e7ed7",
-      "list_name": "At Post Process",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "388630",
       "line": 2,
       "part": "12132600",
       "due": "2026-11-20T18:50:00.000Z",
       "overdue": true,
+      "value": 350.0,
+      "qty": 2.0,
+      "unit_price": 175.0,
+      "description": "(C1) DOOR GREASE SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6a99cd9d75a8b97364f55cc9",
+      "name": "SUN PO 388660 Line 2",
+      "url": "https://trello.com/c/bdAR1gqT/2153-sun-po-388660-line-2",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "customer": "Sun Automation",
+      "po_number": "388660",
+      "line": 2,
+      "part": "12132600",
+      "due": "2026-12-18T18:50:00.000Z",
+      "overdue": false,
       "value": 350.0,
       "qty": 2.0,
       "unit_price": 175.0,
