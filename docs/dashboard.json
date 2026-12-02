@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-02T18:42:20.180089+00:00",
+  "generated_at": "2026-12-02T18:52:33.621927+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 99821.13,
-  "overdue_total": 18910.0,
+  "grand_total": 103786.13,
+  "overdue_total": 23060.0,
   "missing_count": 8,
-  "card_count": 116,
+  "card_count": 118,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 12,
-      "value": 11945.0,
+      "card_count": 16,
+      "value": 16610.0,
       "missing": 1
     },
     {
@@ -126,13 +126,6 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 2,
-      "value": 700.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
       "card_count": 3,
@@ -143,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 109,
-      "value": 99821.13,
+      "card_count": 111,
+      "value": 103786.13,
       "missing": 1
     },
     {
@@ -185,7 +178,7 @@
       "line": 7,
       "part": "11983900",
       "due": "2026-12-02T18:50:00.000Z",
-      "overdue": false,
+      "overdue": true,
       "value": 3600.0,
       "qty": 2.0,
       "unit_price": 1800.0,
@@ -342,6 +335,25 @@
       "qty": 12.0,
       "unit_price": 215.0,
       "description": "PIN SAFETY VT SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1066f53481acc162f60f09",
+      "name": "SUN PO 390827 Line 1",
+      "url": "https://trello.com/c/PVcmwswr/2336-sun-po-390827-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390827",
+      "line": 1,
+      "part": "12094200",
+      "due": "2027-01-15T18:50:00.000Z",
+      "overdue": false,
+      "value": 1950.0,
+      "qty": 1.0,
+      "unit_price": 1950.0,
+      "description": "(PNTM) BRACKET MICROGRIND REINFORCED DS",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -688,6 +700,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b1066f7a8a2e039a0c0b808",
+      "name": "SUN PO 390827 Line 3",
+      "url": "https://trello.com/c/k7zxB8hT/2338-sun-po-390827-line-3",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390827",
+      "line": 3,
+      "part": "46727",
+      "due": "2027-01-29T18:50:00.000Z",
+      "overdue": false,
+      "value": 1240.0,
+      "qty": 31.0,
+      "unit_price": 40.0,
+      "description": "BLOCK SET UP CHAMBER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6af1ceffd3dbbbf0073e5a5c",
       "name": "SUN PO 390108 Line 1",
       "url": "https://trello.com/c/jUuuSLoR/2278-sun-po-390108-line-1",
@@ -850,7 +881,7 @@
       "line": 16,
       "part": "11996700",
       "due": "2026-12-02T18:50:00.000Z",
-      "overdue": false,
+      "overdue": true,
       "value": 900.0,
       "qty": 4.0,
       "unit_price": 225.0,
@@ -950,6 +981,25 @@
       "qty": 5.0,
       "unit_price": 165.0,
       "description": "BLOCK ROCKER 1.75IN",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1066f660648532143dc385",
+      "name": "SUN PO 390827 Line 2",
+      "url": "https://trello.com/c/lUpFRndn/2337-sun-po-390827-line-2",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390827",
+      "line": 2,
+      "part": "21502",
+      "due": "2027-01-25T18:50:00.000Z",
+      "overdue": false,
+      "value": 825.0,
+      "qty": 5.0,
+      "unit_price": 165.0,
+      "description": "RING CLAMP PLANET CARRIER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1159,6 +1209,25 @@
       "qty": 1.0,
       "unit_price": 650.0,
       "description": "ECCENTRIC FEED ROLL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1066f85c1a8129831666a2",
+      "name": "SUN PO 390827 Line 4",
+      "url": "https://trello.com/c/O3AUeGIO/2339-sun-po-390827-line-4",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390827",
+      "line": 4,
+      "part": "STA030715",
+      "due": "2027-01-15T18:50:00.000Z",
+      "overdue": false,
+      "value": 650.0,
+      "qty": 1.0,
+      "unit_price": 650.0,
+      "description": "BLOCK CLAMPING",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1539,44 +1608,6 @@
       "qty": 2.0,
       "unit_price": 175.0,
       "description": "PLATE MOUNTING",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a98600b4a0ad62cceb4d8a4",
-      "name": "SUN PO 388630 Line 2",
-      "url": "https://trello.com/c/WzIyl0fa/2146-sun-po-388630-line-2",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388630",
-      "line": 2,
-      "part": "12132600",
-      "due": "2026-11-20T18:50:00.000Z",
-      "overdue": true,
-      "value": 350.0,
-      "qty": 2.0,
-      "unit_price": 175.0,
-      "description": "(C1) DOOR GREASE SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a99cd9d75a8b97364f55cc9",
-      "name": "SUN PO 388660 Line 2",
-      "url": "https://trello.com/c/bdAR1gqT/2153-sun-po-388660-line-2",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388660",
-      "line": 2,
-      "part": "12132600",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": false,
-      "value": 350.0,
-      "qty": 2.0,
-      "unit_price": 175.0,
-      "description": "(C1) DOOR GREASE SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
