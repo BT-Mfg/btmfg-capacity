@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:19:38.051150+00:00",
+  "generated_at": "2026-12-04T19:29:57.511246+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 93046.13,
   "overdue_total": 22985.0,
@@ -100,15 +100,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 18,
-      "value": 14120.0,
+      "card_count": 17,
+      "value": 10740.0,
       "missing": 0
     },
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 10,
-      "value": 17115.0,
+      "card_count": 11,
+      "value": 20495.0,
       "missing": 0
     },
     {
@@ -121,8 +121,15 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 8,
-      "value": 3270.0,
+      "card_count": 7,
+      "value": 2620.0,
+      "missing": 0
+    },
+    {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 650.0,
       "missing": 0
     }
   ],
@@ -183,8 +190,8 @@
       "card_id": "6a8ecd1872270771001bfbd9",
       "name": "SUN PO 388320 Line 5",
       "url": "https://trello.com/c/F7WYkLcn/2123-sun-po-388320-line-5",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 5,
@@ -1133,8 +1140,8 @@
       "card_id": "6ad65e5f76afa64167e060f9",
       "name": "SUN PO 389682 Line 7",
       "url": "https://trello.com/c/hZqRX22u/2245-sun-po-389682-line-7",
-      "list_id": "63f62315f46e7c220859abe3",
-      "list_name": "Inspection",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "389682",
       "line": 7,
