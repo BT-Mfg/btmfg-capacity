@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:00:46.531932+00:00",
+  "generated_at": "2026-12-04T19:03:03.480919+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 96586.13,
   "overdue_total": 26525.0,
@@ -100,8 +100,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 19,
-      "value": 14770.0,
+      "card_count": 18,
+      "value": 14120.0,
       "missing": 0
     },
     {
@@ -122,7 +122,14 @@
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
       "card_count": 8,
-      "value": 6160.0,
+      "value": 3270.0,
+      "missing": 0
+    },
+    {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 3540.0,
       "missing": 0
     }
   ],
@@ -183,8 +190,8 @@
       "card_id": "6a8ecd261ee665913d52d271",
       "name": "SUN PO 388320 Line 17",
       "url": "https://trello.com/c/FEP58ILh/2135-sun-po-388320-line-17",
-      "list_id": "63f62315f46e7c220859abe3",
-      "list_name": "Inspection",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 17,
@@ -1111,25 +1118,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6ad65e5f76afa64167e060f9",
-      "name": "SUN PO 389682 Line 7",
-      "url": "https://trello.com/c/hZqRX22u/2245-sun-po-389682-line-7",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "389682",
-      "line": 7,
-      "part": "410142",
-      "due": "2026-11-25T18:50:00.000Z",
-      "overdue": true,
-      "value": 650.0,
-      "qty": 1.0,
-      "unit_price": 650.0,
-      "description": "ECCENTRIC FEED ROLL",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6b1066f85c1a8129831666a2",
       "name": "SUN PO 390827 Line 4",
       "url": "https://trello.com/c/O3AUeGIO/2339-sun-po-390827-line-4",
@@ -1164,6 +1152,25 @@
       "qty": 2.0,
       "unit_price": 325.0,
       "description": "CLAMP GF KNIFE (H)",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6ad65e5f76afa64167e060f9",
+      "name": "SUN PO 389682 Line 7",
+      "url": "https://trello.com/c/hZqRX22u/2245-sun-po-389682-line-7",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "customer": "Sun Automation",
+      "po_number": "389682",
+      "line": 7,
+      "part": "410142",
+      "due": "2026-11-25T18:50:00.000Z",
+      "overdue": true,
+      "value": 650.0,
+      "qty": 1.0,
+      "unit_price": 650.0,
+      "description": "ECCENTRIC FEED ROLL",
       "status": "ok",
       "source": "gmail-or-folder"
     },
