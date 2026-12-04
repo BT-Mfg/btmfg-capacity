@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-04T14:13:51.721840+00:00",
+  "generated_at": "2026-12-04T14:25:08.431656+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 97056.13,
+  "grand_total": 96836.13,
   "overdue_total": 21910.0,
   "missing_count": 8,
-  "card_count": 113,
+  "card_count": 112,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
-      "card_count": 12,
-      "value": 9715.0,
+      "card_count": 10,
+      "value": 8360.0,
       "missing": 0
     },
     {
@@ -107,8 +107,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 17,
-      "value": 10285.0,
+      "card_count": 19,
+      "value": 11640.0,
       "missing": 0
     },
     {
@@ -124,20 +124,13 @@
       "card_count": 7,
       "value": 2620.0,
       "missing": 0
-    },
-    {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 1,
-      "value": 220.0,
-      "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 106,
-      "value": 97056.13,
+      "card_count": 105,
+      "value": 96836.13,
       "missing": 1
     },
     {
@@ -1064,8 +1057,8 @@
       "card_id": "6a8ecd1c7da36e1cd415152f",
       "name": "SUN PO 388320 Line 9",
       "url": "https://trello.com/c/NAPCy6Os/2127-sun-po-388320-line-9",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 9,
@@ -1083,8 +1076,8 @@
       "card_id": "6af3107746dce631237b5384",
       "name": "SUN PO 390291 Line 11",
       "url": "https://trello.com/c/EtMetohb/2313-sun-po-390291-line-11",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "390291",
       "line": 11,
@@ -1836,25 +1829,6 @@
       "qty": 1.0,
       "unit_price": 225.0,
       "description": "(PNTM) STANDOFF GUARD  DS HDDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6af1cf005f0f68f00b4e8236",
-      "name": "SUN PO 390108 Line 2",
-      "url": "https://trello.com/c/g9VKk5Ke/2279-sun-po-390108-line-2",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "390108",
-      "line": 2,
-      "part": "41558001",
-      "due": "2026-12-15T18:50:00.000Z",
-      "overdue": false,
-      "value": 220.0,
-      "qty": 1.0,
-      "unit_price": 220.0,
-      "description": "SPROCKET TIMING BELT",
       "status": "ok",
       "source": "gmail-or-folder"
     },
