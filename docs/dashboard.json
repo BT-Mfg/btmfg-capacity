@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T14:32:38.616396+00:00",
+  "generated_at": "2026-12-07T14:39:12.960683+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 92396.13,
   "overdue_total": 22335.0,
@@ -107,15 +107,15 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 11,
-      "value": 20495.0,
+      "card_count": 10,
+      "value": 19195.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed7",
       "list_name": "At Post Process",
-      "card_count": 2,
-      "value": 1680.0,
+      "card_count": 3,
+      "value": 2980.0,
       "missing": 0
     },
     {
@@ -522,25 +522,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a8ecd194e49d2d054f5a099",
-      "name": "SUN PO 388320 Line 6",
-      "url": "https://trello.com/c/cvI47Bnh/2124-sun-po-388320-line-6",
-      "list_id": "643d227b2e31a2d2952a4a97",
-      "list_name": "Okuma M560",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 6,
-      "part": "11982200",
-      "due": "2026-12-03T18:50:00.000Z",
-      "overdue": true,
-      "value": 1300.0,
-      "qty": 2.0,
-      "unit_price": 650.0,
-      "description": "BRACKET PIVOT TORQUE ARM PRINT CYL SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6afc7a30402f115ae6962b76",
       "name": "SUN PO 390503 Line 1",
       "url": "https://trello.com/c/YyUrKuB4/2325-sun-po-390503-line-1",
@@ -575,6 +556,25 @@
       "qty": 2.0,
       "unit_price": 650.0,
       "description": "STUD INTERRUPTER .375",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6a8ecd194e49d2d054f5a099",
+      "name": "SUN PO 388320 Line 6",
+      "url": "https://trello.com/c/cvI47Bnh/2124-sun-po-388320-line-6",
+      "list_id": "62e926e0ad2344544b0e7ed7",
+      "list_name": "At Post Process",
+      "customer": "Sun Automation",
+      "po_number": "388320",
+      "line": 6,
+      "part": "11982200",
+      "due": "2026-12-03T18:50:00.000Z",
+      "overdue": true,
+      "value": 1300.0,
+      "qty": 2.0,
+      "unit_price": 650.0,
+      "description": "BRACKET PIVOT TORQUE ARM PRINT CYL SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
