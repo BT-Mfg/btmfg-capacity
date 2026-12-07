@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T18:38:25.321085+00:00",
+  "generated_at": "2026-12-07T18:43:46.317858+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 92396.13,
   "overdue_total": 23685.0,
@@ -114,22 +114,22 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 10,
-      "value": 19195.0,
+      "card_count": 9,
+      "value": 17495.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed7",
       "list_name": "At Post Process",
-      "card_count": 3,
-      "value": 2980.0,
+      "card_count": 2,
+      "value": 3000.0,
       "missing": 0
     },
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 10,
-      "value": 4340.0,
+      "card_count": 12,
+      "value": 6020.0,
       "missing": 0
     }
   ],
@@ -380,8 +380,8 @@
       "card_id": "6a8ecd1b83ec170fa0e81e1e",
       "name": "SUN PO 388320 Line 8",
       "url": "https://trello.com/c/jMMYZ98k/2126-sun-po-388320-line-8",
-      "list_id": "643d227b2e31a2d2952a4a97",
-      "list_name": "Okuma M560",
+      "list_id": "62e926e0ad2344544b0e7ed7",
+      "list_name": "At Post Process",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 8,
@@ -703,8 +703,8 @@
       "card_id": "6a9af15f090668f5c06a6aab",
       "name": "SUN PO 388533 Line 14",
       "url": "https://trello.com/c/o2HtfjMX/2161-sun-po-388533-line-14",
-      "list_id": "62e926e0ad2344544b0e7ed7",
-      "list_name": "At Post Process",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "388533",
       "line": 14,
@@ -1045,8 +1045,8 @@
       "card_id": "6a8ecd1c7da36e1cd415152f",
       "name": "SUN PO 388320 Line 9",
       "url": "https://trello.com/c/NAPCy6Os/2127-sun-po-388320-line-9",
-      "list_id": "62e926e0ad2344544b0e7ed7",
-      "list_name": "At Post Process",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 9,
