@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-07T20:15:25.884717+00:00",
+  "generated_at": "2026-12-07T20:30:17.373203+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 90676.13,
-  "overdue_total": 24175.0,
+  "grand_total": 87091.13,
+  "overdue_total": 20960.0,
   "missing_count": 8,
-  "card_count": 106,
+  "card_count": 100,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -131,20 +131,13 @@
       "card_count": 3,
       "value": 715.0,
       "missing": 0
-    },
-    {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 6,
-      "value": 3585.0,
-      "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 99,
-      "value": 90676.13,
+      "card_count": 93,
+      "value": 87091.13,
       "missing": 1
     },
     {
@@ -707,25 +700,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a9af15f090668f5c06a6aab",
-      "name": "SUN PO 388533 Line 14",
-      "url": "https://trello.com/c/o2HtfjMX/2161-sun-po-388533-line-14",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388533",
-      "line": 14,
-      "part": "11995900",
-      "due": "2026-11-30T18:50:00.000Z",
-      "overdue": true,
-      "value": 1000.0,
-      "qty": 4.0,
-      "unit_price": 250.0,
-      "description": "(PNTM) BRACKET CABLE CARRIER VT SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6a8ecd288f77f8a3f055a926",
       "name": "SUN PO 388320 Line 19",
       "url": "https://trello.com/c/9Pm0Bkie/2137-sun-po-388320-line-19",
@@ -798,25 +772,6 @@
       "qty": 2.0,
       "unit_price": 450.0,
       "description": "HANDWHEEL",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a9af16125de446ea1041184",
-      "name": "SUN PO 388533 Line 16",
-      "url": "https://trello.com/c/km9jjZfF/2163-sun-po-388533-line-16",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388533",
-      "line": 16,
-      "part": "11996700",
-      "due": "2026-12-02T18:50:00.000Z",
-      "overdue": true,
-      "value": 900.0,
-      "qty": 4.0,
-      "unit_price": 225.0,
-      "description": "(PNT) PLATE SCREEN DS FRAME PRINT SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1026,25 +981,6 @@
       "qty": 2.0,
       "unit_price": 375.0,
       "description": "BAR CROSS RIGHT",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a8ecd1c7da36e1cd415152f",
-      "name": "SUN PO 388320 Line 9",
-      "url": "https://trello.com/c/NAPCy6Os/2127-sun-po-388320-line-9",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 9,
-      "part": "11982600",
-      "due": "2026-12-03T18:50:00.000Z",
-      "overdue": true,
-      "value": 680.0,
-      "qty": 4.0,
-      "unit_price": 170.0,
-      "description": "RETAINER PIN TORQUE ARM SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1353,25 +1289,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a9af16998f097aa2bc10d5e",
-      "name": "SUN PO 388533 Line 33",
-      "url": "https://trello.com/c/PDc0ei7o/2171-sun-po-388533-line-33",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388533",
-      "line": 33,
-      "part": "12093900",
-      "due": "2026-12-04T18:50:00.000Z",
-      "overdue": true,
-      "value": 450.0,
-      "qty": 2.0,
-      "unit_price": 225.0,
-      "description": "(PNT) SUPPORT SWITCH BOX ANILOX SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6ac51ed494055f651d3c1bd3",
       "name": "SUN PO 389403 Line 3",
       "url": "https://trello.com/c/3BmjAzhU/2223-sun-po-389403-line-3",
@@ -1425,25 +1342,6 @@
       "qty": 1.0,
       "unit_price": 385.0,
       "description": "SHAFT REDUCER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a8ecd1a234d80049fea9ce6",
-      "name": "SUN PO 388320 Line 7",
-      "url": "https://trello.com/c/sjQ9crYp/2125-sun-po-388320-line-7",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 7,
-      "part": "11982300",
-      "due": "2026-12-09T18:50:00.000Z",
-      "overdue": false,
-      "value": 370.0,
-      "qty": 2.0,
-      "unit_price": 185.0,
-      "description": "SHAFT LINEAR BEARING PRINT CYL SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1805,25 +1703,6 @@
       "qty": 2.0,
       "unit_price": 95.0,
       "description": "PLATE BEARING RETAINER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6ae350682f45ecf4b0385896",
-      "name": "SUN PO 389836 Line 4",
-      "url": "https://trello.com/c/w7QCqnCY/2258-sun-po-389836-line-4",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "389836",
-      "line": 4,
-      "part": "808183",
-      "due": "2026-12-04T18:50:00.000Z",
-      "overdue": true,
-      "value": 185.0,
-      "qty": 1.0,
-      "unit_price": 185.0,
-      "description": "PLATE ROLLER LOW",
       "status": "ok",
       "source": "gmail-or-folder"
     },
