@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T12:52:01.325763+00:00",
+  "generated_at": "2026-12-08T13:03:34.077966+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 87091.13,
+  "grand_total": 90096.13,
   "overdue_total": 20960.0,
   "missing_count": 8,
-  "card_count": 100,
+  "card_count": 105,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 14,
-      "value": 11110.0,
+      "card_count": 19,
+      "value": 14115.0,
       "missing": 1
     },
     {
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
-      "card_count": 11,
-      "value": 8655.0,
+      "card_count": 10,
+      "value": 7980.0,
       "missing": 0
     },
     {
@@ -107,8 +107,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 14,
-      "value": 9390.0,
+      "card_count": 15,
+      "value": 10065.0,
       "missing": 0
     },
     {
@@ -136,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 93,
-      "value": 87091.13,
+      "card_count": 98,
+      "value": 90096.13,
       "missing": 1
     },
     {
@@ -311,6 +311,25 @@
       "line": 1,
       "part": "12094200",
       "due": "2027-01-15T18:50:00.000Z",
+      "overdue": false,
+      "value": 1950.0,
+      "qty": 1.0,
+      "unit_price": 1950.0,
+      "description": "(PNTM) BRACKET MICROGRIND REINFORCED DS",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b17fd83b612fc65e1463c85",
+      "name": "SUN PO 390936 Line 1",
+      "url": "https://trello.com/c/EgmRDTNL/2340-sun-po-390936-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390936",
+      "line": 1,
+      "part": "12094200",
+      "due": "2027-02-12T18:50:00.000Z",
       "overdue": false,
       "value": 1950.0,
       "qty": 1.0,
@@ -1007,8 +1026,8 @@
       "card_id": "6af1ce4be3a81b5e844a3c64",
       "name": "SUN PO 389998 Line 1",
       "url": "https://trello.com/c/dp1MUr51/2267-sun-po-389998-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "389998",
       "line": 1,
@@ -1038,6 +1057,25 @@
       "qty": 1.0,
       "unit_price": 650.0,
       "description": "BLOCK CLAMPING",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b17fd87c04b9f47cfbd16cc",
+      "name": "SUN PO 390936 Line 5",
+      "url": "https://trello.com/c/zINrppjW/2344-sun-po-390936-line-5",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390936",
+      "line": 5,
+      "part": "STA013130",
+      "due": "2027-02-12T18:50:00.000Z",
+      "overdue": false,
+      "value": 650.0,
+      "qty": 1.0,
+      "unit_price": 650.0,
+      "description": "STUB DRIVE ANILOX",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1707,6 +1745,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b17fd85838b366c82c6fbf9",
+      "name": "SUN PO 390936 Line 3",
+      "url": "https://trello.com/c/xSMKr3EH/2342-sun-po-390936-line-3",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390936",
+      "line": 3,
+      "part": "806111",
+      "due": "2027-01-08T18:50:00.000Z",
+      "overdue": false,
+      "value": 175.0,
+      "qty": 1.0,
+      "unit_price": 175.0,
+      "description": "BLOCK ADJUSTING",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6af1cfce777a209c99386bd2",
       "name": "SUN PO 390250 Line 5",
       "url": "https://trello.com/c/CS34WLEk/2290-sun-po-390250-line-5",
@@ -1741,6 +1798,44 @@
       "qty": 2.0,
       "unit_price": 80.0,
       "description": "SCREW CLAMP",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b17fd844607742b4b2e096c",
+      "name": "SUN PO 390936 Line 2",
+      "url": "https://trello.com/c/cQEzadpB/2341-sun-po-390936-line-2",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390936",
+      "line": 2,
+      "part": "12095500",
+      "due": "2027-02-12T18:50:00.000Z",
+      "overdue": false,
+      "value": 120.0,
+      "qty": 2.0,
+      "unit_price": 60.0,
+      "description": "(PNT) BLOCK STOP  MICROGRIND",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b17fd8694f1f5dee90c0d00",
+      "name": "SUN PO 390936 Line 4",
+      "url": "https://trello.com/c/wPfbdFxi/2343-sun-po-390936-line-4",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "390936",
+      "line": 4,
+      "part": "806112",
+      "due": "2027-02-12T18:50:00.000Z",
+      "overdue": false,
+      "value": 110.0,
+      "qty": 2.0,
+      "unit_price": 55.0,
+      "description": "PLATE MOUNTING RETAINER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
