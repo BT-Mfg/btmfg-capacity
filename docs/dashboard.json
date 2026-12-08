@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:35:34.730215+00:00",
+  "generated_at": "2026-12-08T12:48:06.058007+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 87091.13,
   "overdue_total": 20960.0,
@@ -37,15 +37,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecd",
       "list_name": "PaperWork Made",
-      "card_count": 20,
-      "value": 17933.0,
+      "card_count": 17,
+      "value": 13088.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ece",
       "list_name": "Items to Purchase",
-      "card_count": 6,
-      "value": 7260.0,
+      "card_count": 8,
+      "value": 11810.0,
       "missing": 0
     },
     {
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
-      "card_count": 10,
-      "value": 8360.0,
+      "card_count": 11,
+      "value": 8655.0,
       "missing": 0
     },
     {
@@ -285,8 +285,8 @@
       "card_id": "6af4758365920fcdc6bbe29b",
       "name": "SUN PO 390381 Line 1",
       "url": "https://trello.com/c/WUgsp0l7/2314-sun-po-390381-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "62e926e0ad2344544b0e7ece",
+      "list_name": "Items to Purchase",
       "customer": "Sun Automation",
       "po_number": "390381",
       "line": 1,
@@ -323,8 +323,8 @@
       "card_id": "6afb6dbaf597d58837fdbcb7",
       "name": "SUN PO 390460 Line 1",
       "url": "https://trello.com/c/MueCEU5d/2316-sun-po-390460-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "62e926e0ad2344544b0e7ece",
+      "list_name": "Items to Purchase",
       "customer": "Sun Automation",
       "po_number": "390460",
       "line": 1,
@@ -1501,8 +1501,8 @@
       "card_id": "6af1cfda9dc332eeac0e8f05",
       "name": "SUN PO 390250 Line 15",
       "url": "https://trello.com/c/Vg8Fl1O0/2300-sun-po-390250-line-15",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "62e926e0ad2344544b0e7ed3",
+      "list_name": "TC1 (Haas TL-1)",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 15,
