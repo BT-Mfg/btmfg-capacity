@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T12:19:11.033649+00:00",
+  "generated_at": "2026-12-08T12:32:47.294327+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 87091.13,
   "overdue_total": 20960.0,
@@ -107,8 +107,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 15,
-      "value": 9690.0,
+      "card_count": 14,
+      "value": 9390.0,
       "missing": 0
     },
     {
@@ -128,8 +128,8 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 3,
-      "value": 715.0,
+      "card_count": 4,
+      "value": 1015.0,
       "missing": 0
     }
   ],
@@ -1441,25 +1441,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6ac51ed84bf92f6377dd3669",
-      "name": "SUN PO 389403 Line 7",
-      "url": "https://trello.com/c/Rkdp4kP5/2227-sun-po-389403-line-7",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "389403",
-      "line": 7,
-      "part": "40924602",
-      "due": "2026-11-27T18:50:00.000Z",
-      "overdue": true,
-      "value": 300.0,
-      "qty": 1.0,
-      "unit_price": 300.0,
-      "description": "SPROCKET",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af1cfd0d955b1c4b4100061",
       "name": "SUN PO 390250 Line 6",
       "url": "https://trello.com/c/l6ZeiI9U/2291-sun-po-390250-line-6",
@@ -1475,6 +1456,25 @@
       "qty": 4.0,
       "unit_price": 75.0,
       "description": "STUD - IDLER GEAR",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6ac51ed84bf92f6377dd3669",
+      "name": "SUN PO 389403 Line 7",
+      "url": "https://trello.com/c/Rkdp4kP5/2227-sun-po-389403-line-7",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "customer": "Sun Automation",
+      "po_number": "389403",
+      "line": 7,
+      "part": "40924602",
+      "due": "2026-11-27T18:50:00.000Z",
+      "overdue": true,
+      "value": 300.0,
+      "qty": 1.0,
+      "unit_price": 300.0,
+      "description": "SPROCKET",
       "status": "ok",
       "source": "gmail-or-folder"
     },
