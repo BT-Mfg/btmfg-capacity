@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-08T19:51:58.263567+00:00",
+  "generated_at": "2026-12-08T20:04:31.748252+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 90406.13,
+  "grand_total": 90216.13,
   "overdue_total": 21110.0,
   "missing_count": 8,
-  "card_count": 106,
+  "card_count": 105,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -126,13 +126,6 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 1,
-      "value": 190.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
       "card_count": 1,
@@ -143,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 99,
-      "value": 90406.13,
+      "card_count": 98,
+      "value": 90216.13,
       "missing": 1
     },
     {
@@ -1729,25 +1722,6 @@
       "qty": 2.0,
       "unit_price": 95.0,
       "description": "PLATE BEARING RETAINER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a9af165ed391e494b2ecaba",
-      "name": "SUN PO 388533 Line 28",
-      "url": "https://trello.com/c/4TiDZPiU/2167-sun-po-388533-line-28",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "388533",
-      "line": 28,
-      "part": "12046400",
-      "due": "2026-12-28T18:50:00.000Z",
-      "overdue": false,
-      "value": 190.0,
-      "qty": 2.0,
-      "unit_price": 95.0,
-      "description": "(PNT) SPACER MAGNET DOOR SERVO RDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
