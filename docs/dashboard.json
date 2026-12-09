@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-09T12:35:43.866316+00:00",
+  "generated_at": "2026-12-09T12:41:00.889911+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89766.13,
   "overdue_total": 20660.0,
-  "missing_count": 8,
-  "card_count": 104,
+  "missing_count": 9,
+  "card_count": 105,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -31,14 +31,14 @@
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
       "card_count": 20,
-      "value": 14275.0,
-      "missing": 1
+      "value": 14115.0,
+      "missing": 2
     },
     {
       "list_id": "62e926e0ad2344544b0e7ecd",
       "list_name": "PaperWork Made",
-      "card_count": 17,
-      "value": 13088.0,
+      "card_count": 16,
+      "value": 10168.0,
       "missing": 0
     },
     {
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed4",
       "list_name": "VM1 (Amera-Seki) OFFLINE",
-      "card_count": 6,
-      "value": 2012.0,
+      "card_count": 7,
+      "value": 2172.0,
       "missing": 0
     },
     {
@@ -107,8 +107,8 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 9,
-      "value": 17495.0,
+      "card_count": 10,
+      "value": 20415.0,
       "missing": 0
     },
     {
@@ -129,9 +129,9 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 97,
+      "card_count": 98,
       "value": 89766.13,
-      "missing": 1
+      "missing": 2
     },
     {
       "customer": "Other",
@@ -202,8 +202,8 @@
       "card_id": "6a8ecd164a2fcc0cb5ff6d74",
       "name": "SUN PO 388320 Line 3",
       "url": "https://trello.com/c/zQqlC6l6/2121-sun-po-388320-line-3",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 3,
@@ -1760,8 +1760,8 @@
       "card_id": "6b184e8d4cf89c6e11d01568",
       "name": "SUN PO 390942 Line 1",
       "url": "https://trello.com/c/RkKi5Kzp/2345-sun-po-390942-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
+      "list_id": "62e926e0ad2344544b0e7ed4",
+      "list_name": "VM1 (Amera-Seki) OFFLINE",
       "customer": "Sun Automation",
       "po_number": "390942",
       "line": 1,
@@ -2097,6 +2097,25 @@
       "description": null,
       "status": "no_po_number_in_name",
       "source": null
+    },
+    {
+      "card_id": "6b194c0b2d5a61f8806d2929",
+      "name": "SUN PO 389403 Line 9",
+      "url": "https://trello.com/c/wmJOnyuQ/2346-sun-po-389403-line-9",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "389403",
+      "line": 9,
+      "part": null,
+      "due": "2026-12-12T18:50:00.000Z",
+      "overdue": false,
+      "value": null,
+      "qty": null,
+      "unit_price": null,
+      "description": null,
+      "status": "line_not_found_in_po",
+      "source": "gmail-or-folder"
     },
     {
       "card_id": "6af1ce8463613af22966a125",
