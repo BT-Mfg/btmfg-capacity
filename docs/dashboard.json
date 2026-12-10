@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T17:53:24.238919+00:00",
+  "generated_at": "2026-12-10T18:05:33.517853+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 92636.13,
   "overdue_total": 1530.0,
@@ -126,17 +126,10 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 2,
-      "value": 1350.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 2,
-      "value": 1530.0,
+      "card_count": 4,
+      "value": 2880.0,
       "missing": 0
     }
   ],
@@ -1049,30 +1042,11 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6af1ce4be3a81b5e844a3c64",
-      "name": "SUN PO 389998 Line 1",
-      "url": "https://trello.com/c/dp1MUr51/2267-sun-po-389998-line-1",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "389998",
-      "line": 1,
-      "part": "64438",
-      "due": "2026-12-11T18:50:00.000Z",
-      "overdue": false,
-      "value": 675.0,
-      "qty": 1.0,
-      "unit_price": 675.0,
-      "description": "TIMING ADJUST",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af3107746dce631237b5384",
       "name": "SUN PO 390291 Line 11",
       "url": "https://trello.com/c/EtMetohb/2313-sun-po-390291-line-11",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "390291",
       "line": 11,
@@ -1083,6 +1057,25 @@
       "qty": 1.0,
       "unit_price": 675.0,
       "description": "MODIFIED 64438 TIMING ADJ",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6af1ce4be3a81b5e844a3c64",
+      "name": "SUN PO 389998 Line 1",
+      "url": "https://trello.com/c/dp1MUr51/2267-sun-po-389998-line-1",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "389998",
+      "line": 1,
+      "part": "64438",
+      "due": "2026-12-11T18:50:00.000Z",
+      "overdue": false,
+      "value": 675.0,
+      "qty": 1.0,
+      "unit_price": 675.0,
+      "description": "TIMING ADJUST",
       "status": "ok",
       "source": "gmail-or-folder"
     },
