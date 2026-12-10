@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-10T16:02:19.968990+00:00",
+  "generated_at": "2026-12-10T16:11:31.592853+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 89766.13,
+  "grand_total": 91106.13,
   "overdue_total": 0,
   "missing_count": 9,
-  "card_count": 105,
+  "card_count": 107,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 20,
-      "value": 14115.0,
+      "card_count": 22,
+      "value": 15455.0,
       "missing": 2
     },
     {
@@ -129,8 +129,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 98,
-      "value": 89766.13,
+      "card_count": 100,
+      "value": 91106.13,
       "missing": 2
     },
     {
@@ -651,6 +651,25 @@
       "qty": 31.0,
       "unit_price": 40.0,
       "description": "BLOCK SET UP CHAMBER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1ace26eaf9082b1acbc948",
+      "name": "SUN PO 391044 Line 1",
+      "url": "https://trello.com/c/80UlwxxM/2348-sun-po-391044-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391044",
+      "line": 1,
+      "part": "12258500",
+      "due": "2027-01-22T18:50:00.000Z",
+      "overdue": false,
+      "value": 1200.0,
+      "qty": 1.0,
+      "unit_price": 1200.0,
+      "description": "PLATE MOUNTING SENSOR HEAD ENCODER MG DRIVE",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1772,6 +1791,25 @@
       "qty": 4.0,
       "unit_price": 40.0,
       "description": "KEY JOURNAL ANILOX SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1acdec51fd1a2ceaa5a6ab",
+      "name": "SUN PO 391021 Line 1",
+      "url": "https://trello.com/c/rtJPutEh/2347-sun-po-391021-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391021",
+      "line": 1,
+      "part": "STA042104",
+      "due": "2027-02-05T18:50:00.000Z",
+      "overdue": false,
+      "value": 140.0,
+      "qty": 1.0,
+      "unit_price": 140.0,
+      "description": "RETAINER BEARING",
       "status": "ok",
       "source": "gmail-or-folder"
     },
