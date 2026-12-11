@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T19:05:13.284778+00:00",
+  "generated_at": "2026-12-11T19:06:46.110072+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 94906.13,
   "overdue_total": 20940.0,
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed4",
       "list_name": "VM1 (Amera-Seki) OFFLINE",
-      "card_count": 6,
-      "value": 1842.0,
+      "card_count": 5,
+      "value": 1682.0,
       "missing": 0
     },
     {
@@ -123,6 +123,13 @@
       "list_name": "Inspection",
       "card_count": 3,
       "value": 715.0,
+      "missing": 0
+    },
+    {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 160.0,
       "missing": 0
     },
     {
@@ -1881,8 +1888,8 @@
       "card_id": "6b184e8d4cf89c6e11d01568",
       "name": "SUN PO 390942 Line 1",
       "url": "https://trello.com/c/RkKi5Kzp/2345-sun-po-390942-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed4",
-      "list_name": "VM1 (Amera-Seki) OFFLINE",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "390942",
       "line": 1,
