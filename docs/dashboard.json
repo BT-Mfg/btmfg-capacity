@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T17:19:51.547253+00:00",
+  "generated_at": "2026-12-11T17:33:02.197927+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 93736.13,
+  "grand_total": 94906.13,
   "overdue_total": 9480.0,
   "missing_count": 9,
-  "card_count": 111,
+  "card_count": 112,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 24,
-      "value": 16555.0,
+      "card_count": 25,
+      "value": 17725.0,
       "missing": 2
     },
     {
@@ -136,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 104,
-      "value": 93736.13,
+      "card_count": 105,
+      "value": 94906.13,
       "missing": 2
     },
     {
@@ -696,6 +696,25 @@
       "qty": 2.0,
       "unit_price": 600.0,
       "description": "STABILIZER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1c329966533139fcb9fc8d",
+      "name": "SUN PO 391078 Line 1",
+      "url": "https://trello.com/c/572FTkyU/2351-sun-po-391078-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391078",
+      "line": 1,
+      "part": "31011",
+      "due": "2027-01-22T18:50:00.000Z",
+      "overdue": false,
+      "value": 1170.0,
+      "qty": 6.0,
+      "unit_price": 195.0,
+      "description": "BLOCK STOP ADJUSTABLE (P1)",
       "status": "ok",
       "source": "gmail-or-folder"
     },
