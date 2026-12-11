@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:14:55.211753+00:00",
+  "generated_at": "2026-12-11T14:25:21.321381+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 92636.13,
   "overdue_total": 9480.0,
@@ -86,8 +86,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
-      "card_count": 10,
-      "value": 7980.0,
+      "card_count": 9,
+      "value": 6330.0,
       "missing": 0
     },
     {
@@ -123,6 +123,13 @@
       "list_name": "Inspection",
       "card_count": 3,
       "value": 715.0,
+      "missing": 0
+    },
+    {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 1650.0,
       "missing": 0
     },
     {
@@ -437,8 +444,8 @@
       "card_id": "6ab6bc90b7dff0f676870c71",
       "name": "SUN PO 388976 Line 3",
       "url": "https://trello.com/c/ZGWPntIQ/2208-sun-po-388976-line-3",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "388976",
       "line": 3,
