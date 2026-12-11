@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T14:26:52.443193+00:00",
+  "generated_at": "2026-12-11T14:42:03.125105+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 92636.13,
+  "grand_total": 93286.13,
   "overdue_total": 9480.0,
   "missing_count": 9,
-  "card_count": 109,
+  "card_count": 110,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 22,
-      "value": 15455.0,
+      "card_count": 23,
+      "value": 16105.0,
       "missing": 2
     },
     {
@@ -136,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 102,
-      "value": 92636.13,
+      "card_count": 103,
+      "value": 93286.13,
       "missing": 2
     },
     {
@@ -1133,6 +1133,25 @@
       "qty": 1.0,
       "unit_price": 650.0,
       "description": "STUB DRIVE ANILOX",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b1c0b866ee8d1c7899b7caa",
+      "name": "SUN PO 389682 Line 13",
+      "url": "https://trello.com/c/sLqhhsF2/2349-sun-po-389682-line-13",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "389682",
+      "line": 13,
+      "part": "410142",
+      "due": "2027-01-15T18:50:00.000Z",
+      "overdue": false,
+      "value": 650.0,
+      "qty": 1.0,
+      "unit_price": 650.0,
+      "description": "ECCENTRIC FEED ROLL",
       "status": "ok",
       "source": "gmail-or-folder"
     },
