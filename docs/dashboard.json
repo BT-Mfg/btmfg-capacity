@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-11T19:40:01.824613+00:00",
+  "generated_at": "2026-12-11T19:51:09.308491+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 90796.13,
-  "overdue_total": 16830.0,
+  "grand_total": 89266.13,
+  "overdue_total": 15300.0,
   "missing_count": 9,
-  "card_count": 107,
+  "card_count": 105,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -37,8 +37,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecd",
       "list_name": "PaperWork Made",
-      "card_count": 16,
-      "value": 10168.0,
+      "card_count": 15,
+      "value": 10145.0,
       "missing": 0
     },
     {
@@ -86,22 +86,22 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
-      "card_count": 9,
-      "value": 6330.0,
+      "card_count": 7,
+      "value": 4350.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed4",
       "list_name": "VM1 (Amera-Seki) OFFLINE",
-      "card_count": 5,
-      "value": 1682.0,
+      "card_count": 6,
+      "value": 1705.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 13,
-      "value": 8095.0,
+      "card_count": 15,
+      "value": 10075.0,
       "missing": 0
     },
     {
@@ -124,20 +124,13 @@
       "card_count": 3,
       "value": 715.0,
       "missing": 0
-    },
-    {
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "card_count": 2,
-      "value": 1530.0,
-      "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 100,
-      "value": 90796.13,
+      "card_count": 98,
+      "value": 89266.13,
       "missing": 2
     },
     {
@@ -494,8 +487,8 @@
       "card_id": "6a8ecd27dcadb0adb5296ed7",
       "name": "SUN PO 388320 Line 18",
       "url": "https://trello.com/c/YdW6O38G/2136-sun-po-388320-line-18",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 18,
@@ -795,25 +788,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a9af16125de446ea1041184",
-      "name": "SUN PO 388533 Line 16",
-      "url": "https://trello.com/c/km9jjZfF/2163-sun-po-388533-line-16",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "388533",
-      "line": 16,
-      "part": "11996700",
-      "due": "2026-12-02T18:50:00.000Z",
-      "overdue": true,
-      "value": 900.0,
-      "qty": 4.0,
-      "unit_price": 225.0,
-      "description": "(PNT) PLATE SCREEN DS FRAME PRINT SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6afdf25f1412119bfae5f85c",
       "name": "SUN PO 390501 Line 4",
       "url": "https://trello.com/c/tvcmjA3s/2333-sun-po-390501-line-4",
@@ -1099,25 +1073,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6ad65e5e2a77f93abcc54a42",
-      "name": "SUN PO 389682 Line 6",
-      "url": "https://trello.com/c/C37WrB0B/2244-sun-po-389682-line-6",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "389682",
-      "line": 6,
-      "part": "40924001",
-      "due": "2026-12-09T18:50:00.000Z",
-      "overdue": true,
-      "value": 630.0,
-      "qty": 2.0,
-      "unit_price": 315.0,
-      "description": "(C7) CLIP ASSEMBLY",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6ae351264d261fa0a06e3f5c",
       "name": "SUN PO 389954 Line 1",
       "url": "https://trello.com/c/S7161lGf/2263-sun-po-389954-line-1",
@@ -1140,8 +1095,8 @@
       "card_id": "6a9af16024841b0ce60bf60a",
       "name": "SUN PO 388533 Line 15",
       "url": "https://trello.com/c/cZVrJu74/2162-sun-po-388533-line-15",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "388533",
       "line": 15,
@@ -1976,8 +1931,8 @@
       "card_id": "6af1cfc9c1c0fe19883a2579",
       "name": "SUN PO 390250 Line 1",
       "url": "https://trello.com/c/gs2qJyS1/2286-sun-po-390250-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "62e926e0ad2344544b0e7ed4",
+      "list_name": "VM1 (Amera-Seki) OFFLINE",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 1,
