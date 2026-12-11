@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T14:25:21.321381+00:00",
+  "generated_at": "2026-12-11T14:26:52.443193+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 92636.13,
   "overdue_total": 9480.0,
@@ -100,8 +100,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 14,
-      "value": 9045.0,
+      "card_count": 13,
+      "value": 8095.0,
       "missing": 0
     },
     {
@@ -121,22 +121,15 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 3,
-      "value": 715.0,
-      "missing": 0
-    },
-    {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 1,
-      "value": 1650.0,
+      "card_count": 4,
+      "value": 1665.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 4,
-      "value": 2880.0,
+      "card_count": 5,
+      "value": 4530.0,
       "missing": 0
     }
   ],
@@ -444,8 +437,8 @@
       "card_id": "6ab6bc90b7dff0f676870c71",
       "name": "SUN PO 388976 Line 3",
       "url": "https://trello.com/c/ZGWPntIQ/2208-sun-po-388976-line-3",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "388976",
       "line": 3,
@@ -745,25 +738,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a8ecd288f77f8a3f055a926",
-      "name": "SUN PO 388320 Line 19",
-      "url": "https://trello.com/c/9Pm0Bkie/2137-sun-po-388320-line-19",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 19,
-      "part": "11996400",
-      "due": "2026-12-10T18:50:00.000Z",
-      "overdue": true,
-      "value": 950.0,
-      "qty": 2.0,
-      "unit_price": 475.0,
-      "description": "PLATE MOUNTING REDUCER ANILOX ADJUST SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af1cfd99bfcf836cda4b6ae",
       "name": "SUN PO 390250 Line 14",
       "url": "https://trello.com/c/3zH1C2L3/2299-sun-po-390250-line-14",
@@ -798,6 +772,25 @@
       "qty": 1.0,
       "unit_price": 950.0,
       "description": "ST LAP HOLDER TRAIL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6a8ecd288f77f8a3f055a926",
+      "name": "SUN PO 388320 Line 19",
+      "url": "https://trello.com/c/9Pm0Bkie/2137-sun-po-388320-line-19",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "customer": "Sun Automation",
+      "po_number": "388320",
+      "line": 19,
+      "part": "11996400",
+      "due": "2026-12-10T18:50:00.000Z",
+      "overdue": true,
+      "value": 950.0,
+      "qty": 2.0,
+      "unit_price": 475.0,
+      "description": "PLATE MOUNTING REDUCER ANILOX ADJUST SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
