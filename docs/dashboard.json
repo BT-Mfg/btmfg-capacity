@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T20:46:09.012861+00:00",
+  "generated_at": "2026-12-14T20:55:23.983581+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 19425.0,
@@ -44,8 +44,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ece",
       "list_name": "Items to Purchase",
-      "card_count": 8,
-      "value": 11810.0,
+      "card_count": 7,
+      "value": 10660.0,
       "missing": 0
     },
     {
@@ -58,8 +58,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecf",
       "list_name": "Material and Tooling Ordered/",
-      "card_count": 2,
-      "value": 5500.0,
+      "card_count": 3,
+      "value": 6650.0,
       "missing": 0
     },
     {
@@ -710,8 +710,8 @@
       "card_id": "6af1cfcdbffb4ec6650e2b7a",
       "name": "SUN PO 390250 Line 4",
       "url": "https://trello.com/c/ch8aA4kT/2289-sun-po-390250-line-4",
-      "list_id": "62e926e0ad2344544b0e7ece",
-      "list_name": "Items to Purchase",
+      "list_id": "62e926e0ad2344544b0e7ecf",
+      "list_name": "Material and Tooling Ordered/",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 4,
