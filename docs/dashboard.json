@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:38:55.359365+00:00",
+  "generated_at": "2026-12-14T19:40:08.995276+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 19425.0,
@@ -112,17 +112,10 @@
       "missing": 0
     },
     {
-      "list_id": "63665a4dcb18b00163a290dd",
-      "list_name": "Machining Complete",
-      "card_count": 2,
-      "value": 3230.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ed7",
       "list_name": "At Post Process",
-      "card_count": 2,
-      "value": 3570.0,
+      "card_count": 1,
+      "value": 650.0,
       "missing": 0
     },
     {
@@ -133,10 +126,10 @@
       "missing": 0
     },
     {
-      "list_id": "62e926e0ad2344544b0e7edb",
-      "list_name": "Ready for Invoicing",
-      "card_count": 1,
-      "value": 525.0,
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 4,
+      "value": 6675.0,
       "missing": 0
     },
     {
@@ -223,8 +216,8 @@
       "card_id": "6a8ecd164a2fcc0cb5ff6d74",
       "name": "SUN PO 388320 Line 3",
       "url": "https://trello.com/c/zQqlC6l6/2121-sun-po-388320-line-3",
-      "list_id": "62e926e0ad2344544b0e7ed7",
-      "list_name": "At Post Process",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 3,
@@ -242,8 +235,8 @@
       "card_id": "6a8ecd1fd58ee6b727fe7f89",
       "name": "SUN PO 388320 Line 12",
       "url": "https://trello.com/c/iitFR7D4/2130-sun-po-388320-line-12",
-      "list_id": "63665a4dcb18b00163a290dd",
-      "list_name": "Machining Complete",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 12,
@@ -1192,8 +1185,8 @@
       "card_id": "6b194c0b2d5a61f8806d2929",
       "name": "SUN PO 389403 Line 9",
       "url": "https://trello.com/c/wmJOnyuQ/2346-sun-po-389403-line-9",
-      "list_id": "62e926e0ad2344544b0e7edb",
-      "list_name": "Ready for Invoicing",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "389403",
       "line": 9,
@@ -1436,25 +1429,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6afb6dbf697a8d6edd0827c2",
-      "name": "SUN PO 390460 Line 7",
-      "url": "https://trello.com/c/xBIhmK8r/2322-sun-po-390460-line-7",
-      "list_id": "63665a4dcb18b00163a290dd",
-      "list_name": "Machining Complete",
-      "customer": "Sun Automation",
-      "po_number": "390460",
-      "line": 7,
-      "part": "408491",
-      "due": "2026-12-11T18:50:00.000Z",
-      "overdue": true,
-      "value": 330.0,
-      "qty": 2.0,
-      "unit_price": 165.0,
-      "description": "BRACKET IDLER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6afb6dc161ab4c4f0dd2c0bf",
       "name": "SUN PO 390460 Line 9",
       "url": "https://trello.com/c/QgX6h4iy/2324-sun-po-390460-line-9",
@@ -1489,6 +1463,25 @@
       "qty": 2.0,
       "unit_price": 165.0,
       "description": "BRACKET SCREW JACK GS",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6afb6dbf697a8d6edd0827c2",
+      "name": "SUN PO 390460 Line 7",
+      "url": "https://trello.com/c/xBIhmK8r/2322-sun-po-390460-line-7",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "customer": "Sun Automation",
+      "po_number": "390460",
+      "line": 7,
+      "part": "408491",
+      "due": "2026-12-11T18:50:00.000Z",
+      "overdue": true,
+      "value": 330.0,
+      "qty": 2.0,
+      "unit_price": 165.0,
+      "description": "BRACKET IDLER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
