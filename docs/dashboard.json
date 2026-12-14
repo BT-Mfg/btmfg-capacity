@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:31:44.073920+00:00",
+  "generated_at": "2026-12-14T19:38:55.359365+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 19425.0,
@@ -133,8 +133,8 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7edb",
+      "list_name": "Ready for Invoicing",
       "card_count": 1,
       "value": 525.0,
       "missing": 0
@@ -1192,8 +1192,8 @@
       "card_id": "6b194c0b2d5a61f8806d2929",
       "name": "SUN PO 389403 Line 9",
       "url": "https://trello.com/c/wmJOnyuQ/2346-sun-po-389403-line-9",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7edb",
+      "list_name": "Ready for Invoicing",
       "customer": "Sun Automation",
       "po_number": "389403",
       "line": 9,
