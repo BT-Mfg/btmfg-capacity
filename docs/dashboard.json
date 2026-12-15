@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T20:23:19.001636+00:00",
+  "generated_at": "2026-12-15T20:33:32.465854+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 21970.0,
@@ -93,8 +93,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 11,
-      "value": 8085.0,
+      "card_count": 10,
+      "value": 7980.0,
       "missing": 0
     },
     {
@@ -114,8 +114,8 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 3,
-      "value": 715.0,
+      "card_count": 4,
+      "value": 820.0,
       "missing": 0
     },
     {
@@ -1871,25 +1871,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6af1ce7fdb5523c96ce66a18",
-      "name": "SUN PO 390094 Line 6",
-      "url": "https://trello.com/c/SUrhpRn2/2273-sun-po-390094-line-6",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "390094",
-      "line": 6,
-      "part": "415719",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": false,
-      "value": 105.0,
-      "qty": 1.0,
-      "unit_price": 105.0,
-      "description": "SPACER - REDUCER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af1ce83077bd8d3dbacc088",
       "name": "SUN PO 390094 Line 9",
       "url": "https://trello.com/c/XtkRm760/2276-sun-po-390094-line-9",
@@ -1905,6 +1886,25 @@
       "qty": 1.0,
       "unit_price": 105.0,
       "description": "SPACER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6af1ce7fdb5523c96ce66a18",
+      "name": "SUN PO 390094 Line 6",
+      "url": "https://trello.com/c/SUrhpRn2/2273-sun-po-390094-line-6",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "customer": "Sun Automation",
+      "po_number": "390094",
+      "line": 6,
+      "part": "415719",
+      "due": "2026-12-18T18:50:00.000Z",
+      "overdue": false,
+      "value": 105.0,
+      "qty": 1.0,
+      "unit_price": 105.0,
+      "description": "SPACER - REDUCER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
