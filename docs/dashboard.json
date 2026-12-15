@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T19:44:16.907221+00:00",
+  "generated_at": "2026-12-15T19:52:43.371339+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 21970.0,
@@ -49,24 +49,17 @@
       "missing": 0
     },
     {
-      "list_id": "68b6e197e928884e4fbd054a",
-      "list_name": "OUT FOR QUOTE",
-      "card_count": 3,
-      "value": 2720.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ecf",
       "list_name": "Material and Tooling Ordered/",
-      "card_count": 2,
-      "value": 5500.0,
+      "card_count": 5,
+      "value": 8220.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed1",
       "list_name": "Ready for Machining",
-      "card_count": 3,
-      "value": 2600.0,
+      "card_count": 1,
+      "value": 0.0,
       "missing": 1
     },
     {
@@ -100,15 +93,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 10,
-      "value": 6585.0,
+      "card_count": 11,
+      "value": 8085.0,
       "missing": 0
     },
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 13,
-      "value": 16315.0,
+      "card_count": 14,
+      "value": 17415.0,
       "missing": 0
     },
     {
@@ -434,6 +427,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6af1cf76c9b694916e059d32",
+      "name": "SUN PO 390161 Line 1",
+      "url": "https://trello.com/c/dKVoMsru/2282-sun-po-390161-line-1",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
+      "customer": "Sun Automation",
+      "po_number": "390161",
+      "line": 1,
+      "part": "412602",
+      "due": "2026-12-18T18:50:00.000Z",
+      "overdue": false,
+      "value": 1500.0,
+      "qty": 2.0,
+      "unit_price": 750.0,
+      "description": "HOUSING ECCENTRIC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6afdb90cb1dc07162033d4ed",
       "name": "SUN PO 390512 Line 1",
       "url": "https://trello.com/c/ukpPmeTt/2328-sun-po-390512-line-1",
@@ -449,25 +461,6 @@
       "qty": 1.0,
       "unit_price": 1500.0,
       "description": "DOG ADJUSTABLE METER ROLL",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6af1cf76c9b694916e059d32",
-      "name": "SUN PO 390161 Line 1",
-      "url": "https://trello.com/c/dKVoMsru/2282-sun-po-390161-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed1",
-      "list_name": "Ready for Machining",
-      "customer": "Sun Automation",
-      "po_number": "390161",
-      "line": 1,
-      "part": "412602",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": false,
-      "value": 1500.0,
-      "qty": 2.0,
-      "unit_price": 750.0,
-      "description": "HOUSING ECCENTRIC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -589,8 +582,8 @@
       "card_id": "6af1cfdb0937d6e5b8bf20b6",
       "name": "SUN PO 390250 Line 16",
       "url": "https://trello.com/c/kGnZkRpt/2301-sun-po-390250-line-16",
-      "list_id": "68b6e197e928884e4fbd054a",
-      "list_name": "OUT FOR QUOTE",
+      "list_id": "62e926e0ad2344544b0e7ecf",
+      "list_name": "Material and Tooling Ordered/",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 16,
@@ -665,8 +658,8 @@
       "card_id": "6af1ceffd3dbbbf0073e5a5c",
       "name": "SUN PO 390108 Line 1",
       "url": "https://trello.com/c/jUuuSLoR/2278-sun-po-390108-line-1",
-      "list_id": "68b6e197e928884e4fbd054a",
-      "list_name": "OUT FOR QUOTE",
+      "list_id": "62e926e0ad2344544b0e7ecf",
+      "list_name": "Material and Tooling Ordered/",
       "customer": "Sun Automation",
       "po_number": "390108",
       "line": 1,
@@ -722,8 +715,8 @@
       "card_id": "6af1cfd673ed8e68515e023e",
       "name": "SUN PO 390250 Line 11",
       "url": "https://trello.com/c/ZIiCP8kE/2296-sun-po-390250-line-11",
-      "list_id": "62e926e0ad2344544b0e7ed1",
-      "list_name": "Ready for Machining",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 11,
@@ -1596,8 +1589,8 @@
       "card_id": "6af1ce809ba10509acbb92a6",
       "name": "SUN PO 390094 Line 7",
       "url": "https://trello.com/c/tlIZ52hR/2274-sun-po-390094-line-7",
-      "list_id": "68b6e197e928884e4fbd054a",
-      "list_name": "OUT FOR QUOTE",
+      "list_id": "62e926e0ad2344544b0e7ecf",
+      "list_name": "Material and Tooling Ordered/",
       "customer": "Sun Automation",
       "po_number": "390094",
       "line": 7,
