@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T22:01:49.458460+00:00",
+  "generated_at": "2026-12-15T22:04:44.066051+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 21970.0,
@@ -86,8 +86,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed4",
       "list_name": "VM1 (Amera-Seki) OFFLINE",
-      "card_count": 7,
-      "value": 2642.0,
+      "card_count": 6,
+      "value": 2532.0,
       "missing": 0
     },
     {
@@ -121,15 +121,15 @@
     {
       "list_id": "6ae24b4c645042e7a0bfa059",
       "list_name": "Invoice Now",
-      "card_count": 3,
-      "value": 510.0,
+      "card_count": 1,
+      "value": 110.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 9,
-      "value": 11758.0,
+      "card_count": 12,
+      "value": 12268.0,
       "missing": 0
     }
   ],
@@ -1520,8 +1520,8 @@
       "card_id": "6af1cfd0d955b1c4b4100061",
       "name": "SUN PO 390250 Line 6",
       "url": "https://trello.com/c/l6ZeiI9U/2291-sun-po-390250-line-6",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 6,
@@ -1843,8 +1843,8 @@
       "card_id": "6af1cfaac1c0fe198839ec76",
       "name": "SUN PO 390230 Line 2",
       "url": "https://trello.com/c/U8HYWfRX/2285-sun-po-390230-line-2",
-      "list_id": "62e926e0ad2344544b0e7ed4",
-      "list_name": "VM1 (Amera-Seki) OFFLINE",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "390230",
       "line": 2,
@@ -1878,30 +1878,11 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6af1ce7fdb5523c96ce66a18",
-      "name": "SUN PO 390094 Line 6",
-      "url": "https://trello.com/c/SUrhpRn2/2273-sun-po-390094-line-6",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "customer": "Sun Automation",
-      "po_number": "390094",
-      "line": 6,
-      "part": "415719",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": false,
-      "value": 105.0,
-      "qty": 1.0,
-      "unit_price": 105.0,
-      "description": "SPACER - REDUCER",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6af1ce83077bd8d3dbacc088",
       "name": "SUN PO 390094 Line 9",
       "url": "https://trello.com/c/XtkRm760/2276-sun-po-390094-line-9",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "390094",
       "line": 9,
@@ -1912,6 +1893,25 @@
       "qty": 1.0,
       "unit_price": 105.0,
       "description": "SPACER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6af1ce7fdb5523c96ce66a18",
+      "name": "SUN PO 390094 Line 6",
+      "url": "https://trello.com/c/SUrhpRn2/2273-sun-po-390094-line-6",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
+      "customer": "Sun Automation",
+      "po_number": "390094",
+      "line": 6,
+      "part": "415719",
+      "due": "2026-12-18T18:50:00.000Z",
+      "overdue": false,
+      "value": 105.0,
+      "qty": 1.0,
+      "unit_price": 105.0,
+      "description": "SPACER - REDUCER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
