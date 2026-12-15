@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:20:57.211809+00:00",
+  "generated_at": "2026-12-15T18:36:11.459965+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
   "overdue_total": 19425.0,
@@ -58,8 +58,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecf",
       "list_name": "Material and Tooling Ordered/",
-      "card_count": 6,
-      "value": 7910.0,
+      "card_count": 5,
+      "value": 7525.0,
       "missing": 0
     },
     {
@@ -93,15 +93,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed4",
       "list_name": "VM1 (Amera-Seki) OFFLINE",
-      "card_count": 6,
-      "value": 1705.0,
+      "card_count": 5,
+      "value": 1767.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
       "card_count": 10,
-      "value": 7935.0,
+      "value": 6585.0,
       "missing": 0
     },
     {
@@ -114,15 +114,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed7",
       "list_name": "At Post Process",
-      "card_count": 1,
-      "value": 650.0,
+      "card_count": 2,
+      "value": 2300.0,
       "missing": 0
     },
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 3,
-      "value": 715.0,
+      "card_count": 4,
+      "value": 738.0,
       "missing": 0
     },
     {
@@ -418,8 +418,8 @@
       "card_id": "6a8ecd15008c6cb8a1c3f897",
       "name": "SUN PO 388320 Line 2",
       "url": "https://trello.com/c/w86nb7sP/2120-sun-po-388320-line-2",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
+      "list_id": "62e926e0ad2344544b0e7ed7",
+      "list_name": "At Post Process",
       "customer": "Sun Automation",
       "po_number": "388320",
       "line": 2,
@@ -1387,8 +1387,8 @@
       "card_id": "6af1ce7ca525927610871afc",
       "name": "SUN PO 390094 Line 3",
       "url": "https://trello.com/c/yPc0ALeP/2270-sun-po-390094-line-3",
-      "list_id": "62e926e0ad2344544b0e7ecf",
-      "list_name": "Material and Tooling Ordered/",
+      "list_id": "62e926e0ad2344544b0e7ed4",
+      "list_name": "VM1 (Amera-Seki) OFFLINE",
       "customer": "Sun Automation",
       "po_number": "390094",
       "line": 3,
@@ -1501,8 +1501,8 @@
       "card_id": "6af1cfd0d955b1c4b4100061",
       "name": "SUN PO 390250 Line 6",
       "url": "https://trello.com/c/l6ZeiI9U/2291-sun-po-390250-line-6",
-      "list_id": "62e926e0ad2344544b0e7ed4",
-      "list_name": "VM1 (Amera-Seki) OFFLINE",
+      "list_id": "62e926e0ad2344544b0e7ed5",
+      "list_name": "VM2 (Doosan DNM4500)",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 6,
@@ -1957,8 +1957,8 @@
       "card_id": "6af1cfc9c1c0fe19883a2579",
       "name": "SUN PO 390250 Line 1",
       "url": "https://trello.com/c/gs2qJyS1/2286-sun-po-390250-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed4",
-      "list_name": "VM1 (Amera-Seki) OFFLINE",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 1,
