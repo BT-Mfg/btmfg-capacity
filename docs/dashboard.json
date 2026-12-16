@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-16T18:37:58.662800+00:00",
+  "generated_at": "2026-12-16T18:52:07.037980+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 89791.13,
-  "overdue_total": 21970.0,
+  "overdue_total": 28950.0,
   "missing_count": 10,
   "card_count": 107,
   "by_list": [
@@ -171,7 +171,7 @@
       "line": 7,
       "part": "11983900",
       "due": "2026-12-16T18:50:00.000Z",
-      "overdue": false,
+      "overdue": true,
       "value": 3600.0,
       "qty": 2.0,
       "unit_price": 1800.0,
@@ -190,7 +190,7 @@
       "line": 5,
       "part": "11437500",
       "due": "2026-12-16T18:50:00.000Z",
-      "overdue": false,
+      "overdue": true,
       "value": 3380.0,
       "qty": 4.0,
       "unit_price": 845.0,
