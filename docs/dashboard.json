@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:33:25.917610+00:00",
+  "generated_at": "2026-12-21T18:46:44.380352+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 85832.43,
   "overdue_total": 43102.0,
@@ -80,7 +80,7 @@
       "list_id": "62e926e0ad2344544b0e7ed3",
       "list_name": "TC1 (Haas TL-1)",
       "card_count": 9,
-      "value": 4985.0,
+      "value": 6320.0,
       "missing": 0
     },
     {
@@ -93,15 +93,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 11,
-      "value": 12515.0,
+      "card_count": 9,
+      "value": 9815.0,
       "missing": 0
     },
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
       "card_count": 11,
-      "value": 17150.0,
+      "value": 18135.0,
       "missing": 0
     },
     {
@@ -114,8 +114,8 @@
     {
       "list_id": "63f62315f46e7c220859abe3",
       "list_name": "Inspection",
-      "card_count": 2,
-      "value": 1325.0,
+      "card_count": 4,
+      "value": 1705.0,
       "missing": 0
     },
     {
@@ -427,25 +427,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6af1cf76c9b694916e059d32",
-      "name": "SUN PO 390161 Line 1",
-      "url": "https://trello.com/c/dKVoMsru/2282-sun-po-390161-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
-      "customer": "Sun Automation",
-      "po_number": "390161",
-      "line": 1,
-      "part": "412602",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": true,
-      "value": 1500.0,
-      "qty": 2.0,
-      "unit_price": 750.0,
-      "description": "HOUSING ECCENTRIC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6afdb90cb1dc07162033d4ed",
       "name": "SUN PO 390512 Line 1",
       "url": "https://trello.com/c/ukpPmeTt/2328-sun-po-390512-line-1",
@@ -461,6 +442,25 @@
       "qty": 1.0,
       "unit_price": 1500.0,
       "description": "DOG ADJUSTABLE METER ROLL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6af1cf76c9b694916e059d32",
+      "name": "SUN PO 390161 Line 1",
+      "url": "https://trello.com/c/dKVoMsru/2282-sun-po-390161-line-1",
+      "list_id": "62e926e0ad2344544b0e7ed3",
+      "list_name": "TC1 (Haas TL-1)",
+      "customer": "Sun Automation",
+      "po_number": "390161",
+      "line": 1,
+      "part": "412602",
+      "due": "2026-12-18T18:50:00.000Z",
+      "overdue": true,
+      "value": 1500.0,
+      "qty": 2.0,
+      "unit_price": 750.0,
+      "description": "HOUSING ECCENTRIC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -620,8 +620,8 @@
       "card_id": "6af1ceffd3dbbbf0073e5a5c",
       "name": "SUN PO 390108 Line 1",
       "url": "https://trello.com/c/jUuuSLoR/2278-sun-po-390108-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
       "customer": "Sun Automation",
       "po_number": "390108",
       "line": 1,
@@ -1551,8 +1551,8 @@
       "card_id": "6af1ce7efc3cb073c5629b5a",
       "name": "SUN PO 390094 Line 5",
       "url": "https://trello.com/c/YTfK1M9M/2272-sun-po-390094-line-5",
-      "list_id": "643d227b2e31a2d2952a4a97",
-      "list_name": "Okuma M560",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "390094",
       "line": 5,
@@ -1589,8 +1589,8 @@
       "card_id": "6af1cfce777a209c99386bd2",
       "name": "SUN PO 390250 Line 5",
       "url": "https://trello.com/c/CS34WLEk/2290-sun-po-390250-line-5",
-      "list_id": "62e926e0ad2344544b0e7ed3",
-      "list_name": "TC1 (Haas TL-1)",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 5,
