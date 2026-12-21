@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T18:49:50.015943+00:00",
+  "generated_at": "2026-12-21T19:02:02.357478+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 85832.43,
   "overdue_total": 43102.0,
@@ -1957,7 +1957,7 @@
       "line": null,
       "part": "412602",
       "due": "2026-12-21T18:50:00.000Z",
-      "overdue": false,
+      "overdue": true,
       "value": null,
       "qty": null,
       "unit_price": null,
