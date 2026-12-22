@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T18:43:31.631966+00:00",
+  "generated_at": "2026-12-22T18:57:03.963276+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 90172.43,
   "overdue_total": 44902.0,
@@ -119,17 +119,10 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
-      "card_count": 1,
-      "value": 295.0,
-      "missing": 0
-    },
-    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 9,
-      "value": 9730.0,
+      "card_count": 10,
+      "value": 10025.0,
       "missing": 0
     }
   ],
@@ -1501,8 +1494,8 @@
       "card_id": "6af1cfda9dc332eeac0e8f05",
       "name": "SUN PO 390250 Line 15",
       "url": "https://trello.com/c/Vg8Fl1O0/2300-sun-po-390250-line-15",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 15,
