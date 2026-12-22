@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-22T12:49:35.767069+00:00",
+  "generated_at": "2026-12-22T12:57:50.275637+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 85832.43,
-  "overdue_total": 43102.0,
+  "grand_total": 90172.43,
+  "overdue_total": 44902.0,
   "missing_count": 10,
-  "card_count": 96,
+  "card_count": 102,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 7,
-      "value": 1204.3,
+      "card_count": 13,
+      "value": 5544.3,
       "missing": 3
     },
     {
@@ -129,8 +129,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 87,
-      "value": 85832.43,
+      "card_count": 93,
+      "value": 90172.43,
       "missing": 1
     },
     {
@@ -366,6 +366,44 @@
       "qty": 2.0,
       "unit_price": 950.0,
       "description": "(C5) COVER REDUCER DRIVE PRINT CYL SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b2a7247194d92339c25e487",
+      "name": "SUN PO 391241 Line 1",
+      "url": "https://trello.com/c/KLW4l6Ul/2358-sun-po-391241-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 1,
+      "part": "17314",
+      "due": "2026-10-23T18:50:00.000Z",
+      "overdue": true,
+      "value": 1800.0,
+      "qty": 1.0,
+      "unit_price": 1800.0,
+      "description": "BURNMENT FRAME DS",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b2a724cca1dec00efa2b202",
+      "name": "SUN PO 391241 Line 4",
+      "url": "https://trello.com/c/x6pGs98s/2361-sun-po-391241-line-4",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 4,
+      "part": "67844",
+      "due": "2027-01-29T18:50:00.000Z",
+      "overdue": false,
+      "value": 1800.0,
+      "qty": 3.0,
+      "unit_price": 600.0,
+      "description": "UNIVERSAL JOINT MODIFIED",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1301,6 +1339,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b2a724af3e91ca2069a3e3e",
+      "name": "SUN PO 391241 Line 3",
+      "url": "https://trello.com/c/2OIm4yUc/2360-sun-po-391241-line-3",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 3,
+      "part": "204866",
+      "due": "2027-01-26T18:50:00.000Z",
+      "overdue": false,
+      "value": 425.0,
+      "qty": 1.0,
+      "unit_price": 425.0,
+      "description": "SCREW TAKE UP",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6af31073e22d1d21aca462db",
       "name": "SUN PO 390291 Line 7",
       "url": "https://trello.com/c/Y4hKQOzL/2309-sun-po-390291-line-7",
@@ -1624,6 +1681,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b2a7248d9ebbe6d6b5a63a2",
+      "name": "SUN PO 391241 Line 2",
+      "url": "https://trello.com/c/RVUbNcsJ/2359-sun-po-391241-line-2",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 2,
+      "part": "1A000140",
+      "due": "2027-02-25T18:50:00.000Z",
+      "overdue": false,
+      "value": 135.0,
+      "qty": 1.0,
+      "unit_price": 135.0,
+      "description": "WASHER THRUST",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6b17fd844607742b4b2e096c",
       "name": "SUN PO 390936 Line 2",
       "url": "https://trello.com/c/cQEzadpB/2341-sun-po-390936-line-2",
@@ -1639,6 +1715,25 @@
       "qty": 2.0,
       "unit_price": 60.0,
       "description": "(PNT) BLOCK STOP  MICROGRIND",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b2a724f7ed3acab5f6fb333",
+      "name": "SUN PO 391241 Line 6",
+      "url": "https://trello.com/c/zk1uhACm/2363-sun-po-391241-line-6",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 6,
+      "part": "806112",
+      "due": "2027-02-26T18:50:00.000Z",
+      "overdue": false,
+      "value": 110.0,
+      "qty": 2.0,
+      "unit_price": 55.0,
+      "description": "PLATE MOUNTING RETAINER",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1753,6 +1848,25 @@
       "qty": 2.0,
       "unit_price": 40.0,
       "description": "SCREW SET JAMMING",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b2a724d91eda3cd5ff5f597",
+      "name": "SUN PO 391241 Line 5",
+      "url": "https://trello.com/c/4Cg0K1kI/2362-sun-po-391241-line-5",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391241",
+      "line": 5,
+      "part": "806111",
+      "due": "2027-02-10T18:50:00.000Z",
+      "overdue": false,
+      "value": 70.0,
+      "qty": 1.0,
+      "unit_price": 70.0,
+      "description": "BLOCK ADJUSTING",
       "status": "ok",
       "source": "gmail-or-folder"
     },
