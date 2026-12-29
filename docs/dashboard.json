@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T17:04:40.979899+00:00",
+  "generated_at": "2026-12-29T17:10:13.831508+00:00",
   "board_id": "YG0Dh7Kp",
   "grand_total": 84378.23,
   "overdue_total": 50380.0,
@@ -30,8 +30,8 @@
     {
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
-      "card_count": 7,
-      "value": 2667.8,
+      "card_count": 4,
+      "value": 1067.8,
       "missing": 2
     },
     {
@@ -44,15 +44,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ece",
       "list_name": "Items to Purchase",
-      "card_count": 3,
-      "value": 8150.0,
+      "card_count": 4,
+      "value": 9400.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ecf",
       "list_name": "Material and Tooling Ordered/",
-      "card_count": 2,
-      "value": 5500.0,
+      "card_count": 3,
+      "value": 5690.0,
       "missing": 0
     },
     {
@@ -119,17 +119,17 @@
       "missing": 0
     },
     {
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "card_count": 1,
-      "value": 85.0,
+      "value": 160.0,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
-      "card_count": 6,
-      "value": 8120.0,
+      "card_count": 7,
+      "value": 8205.0,
       "missing": 0
     }
   ],
@@ -589,8 +589,8 @@
       "card_id": "6b33c96d54f0b3e1c7ba94bc",
       "name": "SUN PO 391324 Line 2",
       "url": "https://trello.com/c/VcDzDusB/2365-sun-po-391324-line-2",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
+      "list_id": "62e926e0ad2344544b0e7ece",
+      "list_name": "Items to Purchase",
       "customer": "Sun Automation",
       "po_number": "391324",
       "line": 2,
@@ -1482,8 +1482,8 @@
       "card_id": "6b33e773e3f600ee8070b28c",
       "name": "SUN PO 391335 Line 1",
       "url": "https://trello.com/c/VZAQOorD/2369-sun-po-391335-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
+      "list_id": "62e926e0ad2344544b0e7ecf",
+      "list_name": "Material and Tooling Ordered/",
       "customer": "Sun Automation",
       "po_number": "391335",
       "line": 1,
@@ -1539,8 +1539,8 @@
       "card_id": "6b33c96db59f09009b7c863c",
       "name": "SUN PO 391324 Line 1",
       "url": "https://trello.com/c/D0XPP2hM/2364-sun-po-391324-line-1",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "391324",
       "line": 1,
@@ -1691,8 +1691,8 @@
       "card_id": "6b33c970d6d80546fe947cce",
       "name": "SUN PO 391324 Line 4",
       "url": "https://trello.com/c/u2g7DTJS/2367-sun-po-391324-line-4",
-      "list_id": "6ae24b4c645042e7a0bfa059",
-      "list_name": "Invoice Now",
+      "list_id": "62e926e0ad2344544b0e7ed9",
+      "list_name": "Ready to Ship",
       "customer": "Sun Automation",
       "po_number": "391324",
       "line": 4,
