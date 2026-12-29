@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-29T16:58:18.817861+00:00",
+  "generated_at": "2026-12-29T17:04:40.979899+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 84188.23,
+  "grand_total": 84378.23,
   "overdue_total": 50380.0,
   "missing_count": 9,
-  "card_count": 92,
+  "card_count": 93,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -31,7 +31,7 @@
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
       "card_count": 7,
-      "value": 2562.8,
+      "value": 2667.8,
       "missing": 2
     },
     {
@@ -119,6 +119,13 @@
       "missing": 0
     },
     {
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
+      "card_count": 1,
+      "value": 85.0,
+      "missing": 0
+    },
+    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
       "card_count": 6,
@@ -129,8 +136,8 @@
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 83,
-      "value": 84188.23,
+      "card_count": 84,
+      "value": 84378.23,
       "missing": 0
     },
     {
@@ -1472,6 +1479,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b33e773e3f600ee8070b28c",
+      "name": "SUN PO 391335 Line 1",
+      "url": "https://trello.com/c/VZAQOorD/2369-sun-po-391335-line-1",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391335",
+      "line": 1,
+      "part": "72158",
+      "due": "2027-03-18T18:50:00.000Z",
+      "overdue": false,
+      "value": 190.0,
+      "qty": 1.0,
+      "unit_price": 190.0,
+      "description": "HANDWHEEL 6 OD W/ HANDLE MODIFIED",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6b17fd85838b366c82c6fbf9",
       "name": "SUN PO 390936 Line 3",
       "url": "https://trello.com/c/xSMKr3EH/2342-sun-po-390936-line-3",
@@ -1665,8 +1691,8 @@
       "card_id": "6b33c970d6d80546fe947cce",
       "name": "SUN PO 391324 Line 4",
       "url": "https://trello.com/c/u2g7DTJS/2367-sun-po-391324-line-4",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
+      "list_id": "6ae24b4c645042e7a0bfa059",
+      "list_name": "Invoice Now",
       "customer": "Sun Automation",
       "po_number": "391324",
       "line": 4,
