@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-30T19:21:43.650405+00:00",
+  "generated_at": "2026-12-30T19:35:57.829620+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 83870.43,
-  "overdue_total": 51930.0,
+  "grand_total": 76445.43,
+  "overdue_total": 44505.0,
   "missing_count": 9,
-  "card_count": 88,
+  "card_count": 84,
   "by_list": [
     {
       "list_id": "62e926e0ad2344544b0e7ec9",
@@ -107,8 +107,8 @@
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 8,
-      "value": 13465.0,
+      "card_count": 9,
+      "value": 14065.0,
       "missing": 0
     },
     {
@@ -124,20 +124,13 @@
       "card_count": 3,
       "value": 5220.0,
       "missing": 0
-    },
-    {
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "card_count": 5,
-      "value": 8025.0,
-      "missing": 0
     }
   ],
   "by_customer": [
     {
       "customer": "Sun Automation",
-      "card_count": 79,
-      "value": 83870.43,
+      "card_count": 75,
+      "value": 76445.43,
       "missing": 0
     },
     {
@@ -221,25 +214,6 @@
       "qty": 8.0,
       "unit_price": 365.0,
       "description": "(C7) LINK CONNECTING ANILOX  ADJUST RDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a8ecd1fd58ee6b727fe7f89",
-      "name": "SUN PO 388320 Line 12",
-      "url": "https://trello.com/c/iitFR7D4/2130-sun-po-388320-line-12",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 12,
-      "part": "11988800",
-      "due": "2026-12-11T18:50:00.000Z",
-      "overdue": true,
-      "value": 2900.0,
-      "qty": 4.0,
-      "unit_price": 725.0,
-      "description": "(PNTM) MOUNT JACK ELEVATOR VT SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -358,25 +332,6 @@
       "source": "gmail-or-folder"
     },
     {
-      "card_id": "6a99cd9cf48b3a82dfbfd840",
-      "name": "SUN PO 388660 Line 1",
-      "url": "https://trello.com/c/WmODiWKs/2152-sun-po-388660-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "388660",
-      "line": 1,
-      "part": "12047200",
-      "due": "2026-12-11T18:50:00.000Z",
-      "overdue": true,
-      "value": 1900.0,
-      "qty": 2.0,
-      "unit_price": 950.0,
-      "description": "(C5) COVER REDUCER DRIVE PRINT CYL SRDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
       "card_id": "6b2a724cca1dec00efa2b202",
       "name": "SUN PO 391241 Line 4",
       "url": "https://trello.com/c/x6pGs98s/2361-sun-po-391241-line-4",
@@ -430,25 +385,6 @@
       "qty": 2.0,
       "unit_price": 875.0,
       "description": "LEVER ROCKER DRIVE 50MM",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a8ecd1b83ec170fa0e81e1e",
-      "name": "SUN PO 388320 Line 8",
-      "url": "https://trello.com/c/jMMYZ98k/2126-sun-po-388320-line-8",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 8,
-      "part": "11982400",
-      "due": "2026-12-14T18:50:00.000Z",
-      "overdue": true,
-      "value": 1700.0,
-      "qty": 2.0,
-      "unit_price": 850.0,
-      "description": "(C5) LINK TORQUE ARM PRINT CYL SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -563,25 +499,6 @@
       "qty": 2.0,
       "unit_price": 650.0,
       "description": "STUD INTERRUPTER .375",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6a8ecd194e49d2d054f5a099",
-      "name": "SUN PO 388320 Line 6",
-      "url": "https://trello.com/c/cvI47Bnh/2124-sun-po-388320-line-6",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "388320",
-      "line": 6,
-      "part": "11982200",
-      "due": "2026-12-14T18:50:00.000Z",
-      "overdue": true,
-      "value": 1300.0,
-      "qty": 2.0,
-      "unit_price": 650.0,
-      "description": "BRACKET PIVOT TORQUE ARM PRINT CYL SRDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1061,6 +978,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6ae351264d261fa0a06e3f5c",
+      "name": "SUN PO 389954 Line 1",
+      "url": "https://trello.com/c/S7161lGf/2263-sun-po-389954-line-1",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
+      "customer": "Sun Automation",
+      "po_number": "389954",
+      "line": 1,
+      "part": "41838801",
+      "due": "2026-12-14T18:50:00.000Z",
+      "overdue": true,
+      "value": 600.0,
+      "qty": 1.0,
+      "unit_price": 600.0,
+      "description": "PLATE FEED COVER",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6a9af16024841b0ce60bf60a",
       "name": "SUN PO 388533 Line 15",
       "url": "https://trello.com/c/cZVrJu74/2162-sun-po-388533-line-15",
@@ -1437,25 +1373,6 @@
       "qty": 1.0,
       "unit_price": 226.13,
       "description": "SHAFT ROCKER 1.75 X 058",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6af1cfa95bf508c12178c1bc",
-      "name": "SUN PO 390230 Line 1",
-      "url": "https://trello.com/c/alaImIpy/2284-sun-po-390230-line-1",
-      "list_id": "62e926e0ad2344544b0e7ed9",
-      "list_name": "Ready to Ship",
-      "customer": "Sun Automation",
-      "po_number": "390230",
-      "line": 1,
-      "part": "11811700",
-      "due": "2026-12-18T18:50:00.000Z",
-      "overdue": true,
-      "value": 225.0,
-      "qty": 1.0,
-      "unit_price": 225.0,
-      "description": "(PNTM) STANDOFF GUARD  DS HDDC",
       "status": "ok",
       "source": "gmail-or-folder"
     },
