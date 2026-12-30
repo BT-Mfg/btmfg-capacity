@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-30T16:13:40.539305+00:00",
+  "generated_at": "2026-12-30T16:29:52.298725+00:00",
   "board_id": "YG0Dh7Kp",
-  "grand_total": 84378.23,
+  "grand_total": 84890.43,
   "overdue_total": 52705.0,
   "missing_count": 9,
   "card_count": 93,
@@ -31,21 +31,21 @@
       "list_id": "62e926e0ad2344544b0e7ecc",
       "list_name": "Job Received",
       "card_count": 3,
-      "value": 217.8,
+      "value": 500.0,
       "missing": 2
     },
     {
       "list_id": "62e926e0ad2344544b0e7ecd",
       "list_name": "PaperWork Made",
-      "card_count": 37,
-      "value": 25869.3,
+      "card_count": 36,
+      "value": 25369.3,
       "missing": 0
     },
     {
       "list_id": "62e926e0ad2344544b0e7ece",
       "list_name": "Items to Purchase",
       "card_count": 5,
-      "value": 5950.0,
+      "value": 6180.0,
       "missing": 0
     },
     {
@@ -70,8 +70,8 @@
       "missing": 0
     },
     {
-      "list_id": "658d7db3858d04ad6bed5324",
-      "list_name": "Send to Laser",
+      "list_id": "658d7dbb7dc5646299b05652",
+      "list_name": "At Laser",
       "card_count": 1,
       "value": 250.0,
       "missing": 0
@@ -100,15 +100,15 @@
     {
       "list_id": "62e926e0ad2344544b0e7ed5",
       "list_name": "VM2 (Doosan DNM4500)",
-      "card_count": 10,
-      "value": 10785.0,
+      "card_count": 9,
+      "value": 10705.0,
       "missing": 0
     },
     {
       "list_id": "643d227b2e31a2d2952a4a97",
       "list_name": "Okuma M560",
-      "card_count": 9,
-      "value": 16485.0,
+      "card_count": 10,
+      "value": 16985.0,
       "missing": 0
     },
     {
@@ -126,6 +126,13 @@
       "missing": 0
     },
     {
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
+      "card_count": 1,
+      "value": 80.0,
+      "missing": 0
+    },
+    {
       "list_id": "62e926e0ad2344544b0e7ed9",
       "list_name": "Ready to Ship",
       "card_count": 8,
@@ -137,7 +144,7 @@
     {
       "customer": "Sun Automation",
       "card_count": 84,
-      "value": 84378.23,
+      "value": 84890.43,
       "missing": 0
     },
     {
@@ -681,6 +688,25 @@
       "source": "gmail-or-folder"
     },
     {
+      "card_id": "6b33c97124ecb28d8ba9f511",
+      "name": "SUN PO 391324 Line 5",
+      "url": "https://trello.com/c/lafOUJ4k/2368-sun-po-391324-line-5",
+      "list_id": "62e926e0ad2344544b0e7ece",
+      "list_name": "Items to Purchase",
+      "customer": "Sun Automation",
+      "po_number": "391324",
+      "line": 5,
+      "part": "STA036854",
+      "due": "2027-02-03T18:50:00.000Z",
+      "overdue": false,
+      "value": 1080.0,
+      "qty": 1.0,
+      "unit_price": 1080.0,
+      "description": "PLATE COUPLING FEED ROLL",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
       "card_id": "6af1cfd835a3afa33d513f3a",
       "name": "SUN PO 390250 Line 13",
       "url": "https://trello.com/c/TSnWn6Oj/2298-sun-po-390250-line-13",
@@ -772,25 +798,6 @@
       "qty": 4.0,
       "unit_price": 212.5,
       "description": "(C7) PLATE OS CAPTURE",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6b33c97124ecb28d8ba9f511",
-      "name": "SUN PO 391324 Line 5",
-      "url": "https://trello.com/c/lafOUJ4k/2368-sun-po-391324-line-5",
-      "list_id": "62e926e0ad2344544b0e7ece",
-      "list_name": "Items to Purchase",
-      "customer": "Sun Automation",
-      "po_number": "391324",
-      "line": 5,
-      "part": "STA036854",
-      "due": "2027-02-03T18:50:00.000Z",
-      "overdue": false,
-      "value": 850.0,
-      "qty": 1.0,
-      "unit_price": 850.0,
-      "description": "PLATE COUPLING FEED ROLL",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1121,8 +1128,8 @@
       "card_id": "6a9af16487ec7c3d5b3aa019",
       "name": "SUN PO 388533 Line 19",
       "url": "https://trello.com/c/yFentrpH/2166-sun-po-388533-line-19",
-      "list_id": "62e926e0ad2344544b0e7ecd",
-      "list_name": "PaperWork Made",
+      "list_id": "643d227b2e31a2d2952a4a97",
+      "list_name": "Okuma M560",
       "customer": "Sun Automation",
       "po_number": "388533",
       "line": 19,
@@ -1133,6 +1140,25 @@
       "qty": 4.0,
       "unit_price": 125.0,
       "description": "BLOCK STOP INK BUCKET SRDC",
+      "status": "ok",
+      "source": "gmail-or-folder"
+    },
+    {
+      "card_id": "6b33c96f2d41e230e9c052fb",
+      "name": "SUN PO 391324 Line 3",
+      "url": "https://trello.com/c/TwdUtf8y/2366-sun-po-391324-line-3",
+      "list_id": "62e926e0ad2344544b0e7ecc",
+      "list_name": "Job Received",
+      "customer": "Sun Automation",
+      "po_number": "391324",
+      "line": 3,
+      "part": "407851",
+      "due": "2027-02-12T18:50:00.000Z",
+      "overdue": false,
+      "value": 500.0,
+      "qty": 5.0,
+      "unit_price": 100.0,
+      "description": "RETAINER GREASE",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1406,8 +1432,8 @@
       "card_id": "6afb6dbe69efb37780b51a23",
       "name": "SUN PO 390460 Line 6",
       "url": "https://trello.com/c/kI6K4AzQ/2321-sun-po-390460-line-6",
-      "list_id": "658d7db3858d04ad6bed5324",
-      "list_name": "Send to Laser",
+      "list_id": "658d7dbb7dc5646299b05652",
+      "list_name": "At Laser",
       "customer": "Sun Automation",
       "po_number": "390460",
       "line": 6,
@@ -1456,25 +1482,6 @@
       "qty": 1.0,
       "unit_price": 225.0,
       "description": "(PNTM) STANDOFF GUARD  DS HDDC",
-      "status": "ok",
-      "source": "gmail-or-folder"
-    },
-    {
-      "card_id": "6b33c96f2d41e230e9c052fb",
-      "name": "SUN PO 391324 Line 3",
-      "url": "https://trello.com/c/TwdUtf8y/2366-sun-po-391324-line-3",
-      "list_id": "62e926e0ad2344544b0e7ecc",
-      "list_name": "Job Received",
-      "customer": "Sun Automation",
-      "po_number": "391324",
-      "line": 3,
-      "part": "407851",
-      "due": "2027-02-12T18:50:00.000Z",
-      "overdue": false,
-      "value": 217.8,
-      "qty": 5.0,
-      "unit_price": 43.56,
-      "description": "RETAINER GREASE",
       "status": "ok",
       "source": "gmail-or-folder"
     },
@@ -1729,8 +1736,8 @@
       "card_id": "6af1cfd7e4d3f29b83f851c4",
       "name": "SUN PO 390250 Line 12",
       "url": "https://trello.com/c/yqtvsh2W/2297-sun-po-390250-line-12",
-      "list_id": "62e926e0ad2344544b0e7ed5",
-      "list_name": "VM2 (Doosan DNM4500)",
+      "list_id": "63f62315f46e7c220859abe3",
+      "list_name": "Inspection",
       "customer": "Sun Automation",
       "po_number": "390250",
       "line": 12,
